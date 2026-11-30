@@ -867,6 +867,16 @@
     "addedAt": 1795707897393
   },
   {
+    "word": "doctorate",
+    "phonetic": "/ˈdɒk.tə.ɹeɪt/",
+    "partOfSpeech": "noun",
+    "definition": "noun: The highest degree awarded by a university faculty.\nverb: To make (someone) into a doctor.",
+    "example": "",
+    "usage": [],
+    "context": "She holds a master’s degree in mathematics from Yale University and a doctorate in music from the University of Toronto.",
+    "addedAt": 1795980994364
+  },
+  {
     "word": "redacted",
     "phonetic": "",
     "partOfSpeech": "verb",
