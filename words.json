@@ -877,5 +877,19 @@
     ],
     "context": "",
     "addedAt": 1796026104968
+  },
+  {
+    "word": "wilt",
+    "phonetic": "/wɪlt/",
+    "partOfSpeech": "noun",
+    "definition": "noun: The act of wilting or the state of being wilted.\nnoun: Any of various plant diseases characterized by wilting.\nverb: To droop or become limp and flaccid (as a dying leaf or flower).\nverb: To fatigue; to lose strength.",
+    "example": "Do what you will.",
+    "usage": [
+      "I’ve told him three times, but he won’t take his medicine.",
+      "Unfortunately, only one of these gloves will actually fit over my hand.",
+      "All the fans were willing their team to win the game."
+    ],
+    "context": "The disease is caused by a fungus that blocks the elms’ vascular (water, nutrient and food transport) system, causing branches to wilt and die.",
+    "addedAt": 1796032578614
   }
 ]
