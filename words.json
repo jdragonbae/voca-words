@@ -911,5 +911,44 @@
     "usage": [],
     "context": "The disease is caused by a fungus that blocks the elms’ vascular (water, nutrient and food transport) system, causing branches to wilt and die.",
     "addedAt": 1796032740225
+  },
+  {
+    "word": "logs",
+    "phonetic": "/lɑɡz/",
+    "partOfSpeech": "noun",
+    "definition": "noun: The trunk of a dead tree, cleared of branches.\nnoun: Any bulky piece as cut from the above, used as timber, fuel etc.\nverb: To cut trees into logs.\nverb: To cut down (trees).",
+    "example": "They walked across the stream on a fallen log.",
+    "usage": [
+      "to log the miles travelled by a ship",
+      "To multiply two numbers, add their logs."
+    ],
+    "context": "The wood came in the form of logs destined for boat building and its intact bark was perfect for the elm bark beetles that spread the deadly fungus.",
+    "addedAt": 1796032997095
+  },
+  {
+    "word": "intact",
+    "phonetic": "/ɪnˈtækt/",
+    "partOfSpeech": "adjective",
+    "definition": "adjective: Left complete or whole; not touched, defiled, sullied or otherwise damaged\nadjective: Of animals, not castrated: an intact bull.",
+    "example": "I packed my belongings carefully so that they would survive the move intact.",
+    "usage": [
+      "The opposite of a circumcised penis is an intact penis."
+    ],
+    "context": "The wood came in the form of logs destined for boat building and its intact bark was perfect for the elm bark beetles that spread the deadly fungus.",
+    "addedAt": 1796033024482
+  },
+  {
+    "word": "bark",
+    "phonetic": "/bɑːk/",
+    "partOfSpeech": "noun",
+    "definition": "noun: The short, loud, explosive sound uttered by a dog, a fox, and some other animals.\nnoun: An abrupt loud vocal utterance.\nverb: To make a short, loud, explosive noise with the vocal organs (said of animals, especially dogs).\nverb: To make a clamor; to make importunate outcries.",
+    "example": "The neighbour's dog is always barking.",
+    "usage": [
+      "The sergeant barked an order.",
+      "to bark one’s heel",
+      "bark the roof of a hut"
+    ],
+    "context": "The wood came in the form of logs destined for boat building and its intact bark was perfect for the elm bark beetles that spread the deadly fungus.",
+    "addedAt": 1796033031061
   }
 ]
