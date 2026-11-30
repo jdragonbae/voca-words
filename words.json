@@ -891,5 +891,25 @@
     ],
     "context": "The disease is caused by a fungus that blocks the elms’ vascular (water, nutrient and food transport) system, causing branches to wilt and die.",
     "addedAt": 1796032578614
+  },
+  {
+    "word": "virulent",
+    "phonetic": "/ˈvɪɹjʊlənt/",
+    "partOfSpeech": "adjective",
+    "definition": "adjective: (of a disease or disease-causing agent) Highly infectious, malignant or deadly.\nadjective: Hostile to the point of being venomous; intensely acrimonious.",
+    "example": "The politicians were virulent in their hatred of the president.",
+    "usage": [],
+    "context": "This time, the beetles carried a much more virulent strain that destroyed the vast majority of British elms.",
+    "addedAt": 1796032690609
+  },
+  {
+    "word": "vascular",
+    "phonetic": "",
+    "partOfSpeech": "adjective",
+    "definition": "adjective: Relating to the flow of fluids, such as blood, lymph, or sap, through the body of an animal or plant, or to the vessels that carry such fluids",
+    "example": "",
+    "usage": [],
+    "context": "The disease is caused by a fungus that blocks the elms’ vascular (water, nutrient and food transport) system, causing branches to wilt and die.",
+    "addedAt": 1796032740225
   }
 ]
