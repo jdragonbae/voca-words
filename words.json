@@ -867,13 +867,15 @@
     "addedAt": 1795707897393
   },
   {
-    "word": "doctorate",
-    "phonetic": "/ˈdɒk.tə.ɹeɪt/",
-    "partOfSpeech": "noun",
-    "definition": "noun: The highest degree awarded by a university faculty.\nverb: To make (someone) into a doctor.",
-    "example": "",
-    "usage": [],
-    "context": "She holds a master’s degree in mathematics from Yale University and a doctorate in music from the University of Toronto.",
-    "addedAt": 1795980994364
+    "word": "redacted",
+    "phonetic": "",
+    "partOfSpeech": "verb",
+    "definition": "verb: To censor, to black out or remove parts of a document while releasing the remainder.\nverb: To black out legally protected sections of text in a document provided to opposing counsel, typically as part of the discovery process.\nadjective: Edited or censored.",
+    "example": "The military will redact the document before releasing it, blacking out sections that are classified.",
+    "usage": [
+      "The government released the redacted document, so most of it was blacked out as secret."
+    ],
+    "context": "",
+    "addedAt": 1796026104968
   }
 ]
