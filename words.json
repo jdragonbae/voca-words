@@ -1052,5 +1052,15 @@
     "usage": [],
     "context": "Telia announces over 300 redundancies in Finland",
     "addedAt": 1796203632093
+  },
+  {
+    "word": "outset",
+    "phonetic": "/ˈaʊtsɛt/",
+    "partOfSpeech": "noun",
+    "definition": "noun: The beginning or initial stage of something.\nverb: (CSS) To cause (a design element) to extend around the outside of something else, the opposite of being inset.",
+    "example": "He agreed and understood from the outset, so don't bother explaining again.",
+    "usage": [],
+    "context": "",
+    "addedAt": 1796203773322
   }
 ]
