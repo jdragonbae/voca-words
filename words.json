@@ -1022,6 +1022,68 @@
     "addedAt": 1796065682494
   },
   {
+    "word": "succumbed",
+    "phonetic": "",
+    "partOfSpeech": "verb",
+    "definition": "verb: To yield to an overpowering force or overwhelming desire.\nverb: To give up, or give in.",
+    "example": "Thai culture as in many other Asian cultures, is succumbing to the influence of westernization.",
+    "usage": [
+      "succumb to pneumonia"
+    ],
+    "context": "The key, Russell says, is to identify and study those trees that have survived and work out why they stood tall when millions of others succumbed.",
+    "addedAt": 1796136536384
+  },
+  {
+    "word": "hedgerows",
+    "phonetic": "",
+    "partOfSpeech": "noun",
+    "definition": "noun: A row of closely planted bushes or trees forming a hedge",
+    "example": "",
+    "usage": [],
+    "context": "Today, elms still exist in the southern English countryside but mostly only in low hedgerows between fields.",
+    "addedAt": 1796138444120
+  },
+  {
+    "word": "redundancies",
+    "phonetic": "",
+    "partOfSpeech": "noun",
+    "definition": "noun: The state of being redundant\nnoun: A superfluity; something redundant or excessive; a needless repetition in language",
+    "example": "",
+    "usage": [],
+    "context": "Telia announces over 300 redundancies in Finland",
+    "addedAt": 1796203632093
+  },
+  {
+    "word": "outset",
+    "phonetic": "/ˈaʊtsɛt/",
+    "partOfSpeech": "noun",
+    "definition": "noun: The beginning or initial stage of something.\nverb: (CSS) To cause (a design element) to extend around the outside of something else, the opposite of being inset.",
+    "example": "He agreed and understood from the outset, so don't bother explaining again.",
+    "usage": [],
+    "context": "",
+    "addedAt": 1796203773322
+  },
+  {
+    "word": "couriers",
+    "phonetic": "",
+    "partOfSpeech": "noun",
+    "definition": "noun: A person who looks after and guides tourists\nnoun: A person who delivers messages\nverb: To deliver by courier.",
+    "example": "We'll have the contract couriered to you.",
+    "usage": [],
+    "context": "Inside Wolt's world — Couriers and restaurants struggle as bosses get richer",
+    "addedAt": 1796203868726
+  },
+  {
+    "word": "endeavour",
+    "phonetic": "/ɪnˈdɛv.ə/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A sincere attempt; a determined or assiduous effort towards a specific goal; assiduous or persistent activity.\nverb: To exert oneself.\nverb: To attempt through application of effort (to do something); to try strenuously.",
+    "example": "",
+    "usage": [],
+    "context": "",
+    "addedAt": 1796204503374
+  },
+  {
     "word": "quirky",
     "phonetic": "",
     "partOfSpeech": "adjective",
@@ -1032,16 +1094,6 @@
     "addedAt": 1796234847724
   },
   {
-    "word": "hedgerows",
-    "phonetic": "",
-    "partOfSpeech": "noun",
-    "definition": "noun: A row of closely planted bushes or trees forming a hedge",
-    "example": "",
-    "usage": [],
-    "context": "Today, elms still exist in the southern English countryside but mostly only in low hedgerows between fields.",
-    "addedAt": 1796236970635
-  },
-  {
     "word": "specimens",
     "phonetic": "/ˈspɛsɪmɪnz/",
     "partOfSpeech": "noun",
@@ -1050,18 +1102,6 @@
     "usage": [],
     "context": "Yet mature specimens have been identified, in counties such as Cambridgeshire, that are hundreds of years old, and have mysteriously escaped the epidemic.",
     "addedAt": 1796251571593
-  },
-  {
-    "word": "succumbed",
-    "phonetic": "",
-    "partOfSpeech": "verb",
-    "definition": "verb: To yield to an overpowering force or overwhelming desire.\nverb: To give up, or give in.",
-    "example": "Thai culture as in many other Asian cultures, is succumbing to the influence of westernization.",
-    "usage": [
-      "succumb to pneumonia"
-    ],
-    "context": "The key, Russell says, is to identify and study those trees that have survived and work out why they stood tall when millions of others succumbed.",
-    "addedAt": 1796251607428
   },
   {
     "word": "counties",
