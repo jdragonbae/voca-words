@@ -1226,5 +1226,29 @@
     "usage": [],
     "context": "For centuries, elm ran a close second to oak as the hardwood tree of choice in Britain and was in many instances the most prominent tree in the landscape.",
     "addedAt": 1796402533099
+  },
+  {
+    "word": "crates",
+    "phonetic": "/kɹeɪts/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A large open box or basket, used especially to transport fragile goods.\nnoun: (mildly) A vehicle (car, aircraft, spacecraft, etc.) seen as unreliable.\nverb: To put into a crate.\nverb: To keep in a crate.",
+    "example": "",
+    "usage": [],
+    "context": "In the 18th century, it was planted more widely and its wood was used for items such as storage crates and flooring.",
+    "addedAt": 1796402663025
+  },
+  {
+    "word": "flooring",
+    "phonetic": "",
+    "partOfSpeech": "verb",
+    "definition": "verb: To cover or furnish with a floor.\nverb: To strike down or lay level with the floor; to knock down.\nnoun: A floor.\nnoun: A material used to make floors.",
+    "example": "floor a house with pine boards",
+    "usage": [
+      "As soon as our driver saw an insurgent in a car holding a detonation device, he floored the pedal and was 2,000 feet away when that car bomb exploded. We escaped certain death in the nick of time!",
+      "Floored or crushed by him. — Coleridge",
+      "We were floored by his confession."
+    ],
+    "context": "In the 18th century, it was planted more widely and its wood was used for items such as storage crates and flooring.",
+    "addedAt": 1796402683900
   }
 ]
