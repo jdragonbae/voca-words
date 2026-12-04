@@ -1135,5 +1135,25 @@
     ],
     "context": "Working districts",
     "addedAt": 1796385341161
+  },
+  {
+    "word": "aggravated",
+    "phonetic": "",
+    "partOfSpeech": "verb",
+    "definition": "verb: To make (an offence) worse or more severe; to increase in offensiveness or heinousness.\nverb: (by extension) To make worse; to exacerbate.\nadjective: Having been the subject of aggravation; frustrated and angry.",
+    "example": "He aggravated the story.",
+    "usage": [],
+    "context": "The couple is suspected of the aggravated deprivation of liberty of their children, having allegedly taken them from a child protection unit without permission in May 2024.",
+    "addedAt": 1796387820182
+  },
+  {
+    "word": "deprivation",
+    "phonetic": "/dɛp.ɹɪ.veɪʃən/",
+    "partOfSpeech": "noun",
+    "definition": "noun: The act of depriving, dispossessing, or bereaving; the act of deposing or divesting of some dignity.\nnoun: The state of being deprived",
+    "example": "He was suffering from deprivation of sleep.",
+    "usage": [],
+    "context": "The couple is suspected of the aggravated deprivation of liberty of their children, having allegedly taken them from a child protection unit without permission in May 2024.",
+    "addedAt": 1796387840535
   }
 ]
