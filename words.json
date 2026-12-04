@@ -1155,5 +1155,46 @@
     "usage": [],
     "context": "The couple is suspected of the aggravated deprivation of liberty of their children, having allegedly taken them from a child protection unit without permission in May 2024.",
     "addedAt": 1796387840535
+  },
+  {
+    "word": "disputed",
+    "phonetic": "/dɪsˈpjuːtɪd/",
+    "partOfSpeech": "verb",
+    "definition": "verb: To contend in argument; to argue against something maintained, upheld, or claimed, by another\nverb: To make a subject of disputation; to argue pro and con; to discuss\nadjective: Argued; not certain, agreed upon, or accepted.",
+    "example": "Some residents disputed the proposal, saying it was based more on emotion than fact.",
+    "usage": [
+      "to dispute assertions or arguments",
+      "The theory, though common, was widely disputed."
+    ],
+    "context": "However, ICE agents disputed this.",
+    "addedAt": 1796394789463
+  },
+  {
+    "word": "barred",
+    "phonetic": "/ˈbɑː(ɹ)d/",
+    "partOfSpeech": "verb",
+    "definition": "verb: To obstruct the passage of (someone or something).\nverb: To prohibit.\nadjective: Having bars; striped.\nadjective: Prevented, either by a physical barrier or by conditions.",
+    "example": "Our way was barred by a huge rockfall.",
+    "usage": [
+      "I couldn't get into the nightclub because I had been barred.",
+      "bar the door",
+      "He is barred by term limits from running for a third term in office."
+    ],
+    "context": "Either way, she would be barred from returning for ten years.",
+    "addedAt": 1796394829208
+  },
+  {
+    "word": "custody",
+    "phonetic": "/ˈkʌstədiː/",
+    "partOfSpeech": "noun",
+    "definition": "noun: The legal right to take care of something or somebody, especially children.\nnoun: Temporary possession or care of somebody else's property.",
+    "example": "The court awarded custody to the child's father.",
+    "usage": [
+      "I couldn't pay the bill and now my passport is in custody of the hotel management.",
+      "He was mistreated while in police custody.",
+      "The Custody of the Holy Land includes the monasteries of Bethlehem, Nazareth, and Jerusalem."
+    ],
+    "context": "Agents handcuffed her and took her into custody.",
+    "addedAt": 1796394871359
   }
 ]
