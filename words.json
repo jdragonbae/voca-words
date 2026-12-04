@@ -1196,5 +1196,25 @@
     ],
     "context": "Agents handcuffed her and took her into custody.",
     "addedAt": 1796394871359
+  },
+  {
+    "word": "resembles",
+    "phonetic": "",
+    "partOfSpeech": "verb",
+    "definition": "verb: To be like or similar to (something); to represent as similar.\nverb: To compare; to regard as similar, to liken.",
+    "example": "The twins resemble each other.",
+    "usage": [],
+    "context": "Detention centre resembles prison",
+    "addedAt": 1796394932903
+  },
+  {
+    "word": "detention",
+    "phonetic": "/dɪˈtɛnʃən/",
+    "partOfSpeech": "noun",
+    "definition": "noun: The act of detaining or the state of being detained.\nnoun: A temporary state of custody or confinement, especially of a prisoner awaiting trial, or of a student being punished.",
+    "example": "",
+    "usage": [],
+    "context": "Detention centre resembles prison",
+    "addedAt": 1796394937569
   }
 ]
