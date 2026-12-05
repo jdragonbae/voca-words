@@ -1274,5 +1274,27 @@
     "usage": [],
     "context": "Absolutely abhorrent.",
     "addedAt": 1796484717042
+  },
+  {
+    "word": "primal",
+    "phonetic": "/ˈpɹaɪməl/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A primal cut (of meat).\nverb: To take part in primal therapy.\nadjective: Being the first in time or in history.\nadjective: Of greatest importance; primary.",
+    "example": "primal man",
+    "usage": [],
+    "context": "I do feel like large portions of these types of criminals have such poor intelligence that they really can’t think past primal impulse and basic thoughts.",
+    "addedAt": 1796485326319
+  },
+  {
+    "word": "impulse",
+    "phonetic": "/ˈɪmpʌls/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A thrust; a push; a sudden force that impels.\nnoun: A wish or urge, particularly a sudden one prompting action.\nverb: To impel; to incite.",
+    "example": "The impulse to learn drove me to study night and day.",
+    "usage": [
+      "The total impulse from the impact will depend on the kinetic energy of the bullet."
+    ],
+    "context": "I do feel like large portions of these types of criminals have such poor intelligence that they really can’t think past primal impulse and basic thoughts.",
+    "addedAt": 1796485331263
   }
 ]
