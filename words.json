@@ -1351,5 +1351,17 @@
     ],
     "context": "‘The beetles can just march in if we’re not careful, as the threat is right on our doorstep,’ says Bourne.",
     "addedAt": 1796489156551
+  },
+  {
+    "word": "appear",
+    "phonetic": "/əˈpiːɹ/",
+    "partOfSpeech": "verb",
+    "definition": "verb: To come or be in sight; to be in view; to become visible.\nverb: To come before the public.",
+    "example": "A great writer appeared at that time.",
+    "usage": [
+      "He appeared quite happy with the result."
+    ],
+    "context": "Local factors appear to have contributed to their survival.",
+    "addedAt": 1796489847822
   }
 ]
