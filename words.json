@@ -1316,5 +1316,18 @@
     "usage": [],
     "context": "Given how ingrained elm is in British culture, it’s unsurprising the tree has many advocates.",
     "addedAt": 1796488804132
+  },
+  {
+    "word": "unfold",
+    "phonetic": "/ʌnˈfəʊld/",
+    "partOfSpeech": "noun",
+    "definition": "noun: In functional programming, a kind of higher-order function that is the opposite of a fold.\nverb: To undo a folding.\nverb: To turn out; to happen; to develop.",
+    "example": "to unfold a map; to unfold a tablecloth; she unpacks the new dress and unfolds it carefully",
+    "usage": [
+      "to unfold one's designs;  to unfold the principles of a science",
+      "to unfold sheep"
+    ],
+    "context": "‘I saw Dutch elm disease unfold as a small boy,’ he says.",
+    "addedAt": 1796488925243
   }
 ]
