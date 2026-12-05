@@ -1363,5 +1363,19 @@
     ],
     "context": "Local factors appear to have contributed to their survival.",
     "addedAt": 1796489847822
+  },
+  {
+    "word": "determined",
+    "phonetic": "/dɪˈtɜːmɪnd/",
+    "partOfSpeech": "verb",
+    "definition": "verb: To set the boundaries or limits of.\nverb: To ascertain definitely; to figure out, find out, or conclude by analyzing, calculating, or investigating.\nadjective: Decided; resolute, possessing much determination.",
+    "example": "The news of his father's illness determined him to depart immediately.",
+    "usage": [
+      "The court has determined the cause.",
+      "I determined to go home at once.",
+      "I'm determined to get a good grade on my exam."
+    ],
+    "context": "Strong winds from the sea make it difficult for the determined elm bark beetle to attack this coastal city’s elm population.",
+    "addedAt": 1796490076867
   }
 ]
