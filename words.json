@@ -1329,5 +1329,15 @@
     ],
     "context": "‘I saw Dutch elm disease unfold as a small boy,’ he says.",
     "addedAt": 1796488925243
+  },
+  {
+    "word": "march",
+    "phonetic": "/mɑːtʃ/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A formal, rhythmic way of walking, used especially by soldiers, bands and in ceremonies.\nnoun: A political rally or parade\nverb: To walk with long, regular strides, as a soldier does.\nverb: To cause someone to walk somewhere.",
+    "example": "the march of time",
+    "usage": [],
+    "context": "‘The beetles can just march in if we’re not careful, as the threat is right on our doorstep,’ says Bourne.",
+    "addedAt": 1796489091516
   }
 ]
