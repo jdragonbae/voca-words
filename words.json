@@ -1306,5 +1306,15 @@
     "usage": [],
     "context": "However, the situation is precarious.",
     "addedAt": 1796487028122
+  },
+  {
+    "word": "ingrained",
+    "phonetic": "",
+    "partOfSpeech": "verb",
+    "definition": "verb: To dye with a fast or lasting colour.\nverb: To make (something) deeply part of something else.\nadjective: Being an element; present in the essence of a thing\nadjective: Fixed, established",
+    "example": "The dirt was deeply ingrained in the carpet.",
+    "usage": [],
+    "context": "Given how ingrained elm is in British culture, it’s unsurprising the tree has many advocates.",
+    "addedAt": 1796488804132
   }
 ]
