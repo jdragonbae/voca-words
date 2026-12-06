@@ -1377,5 +1377,37 @@
     ],
     "context": "Strong winds from the sea make it difficult for the determined elm bark beetle to attack this coastal city’s elm population.",
     "addedAt": 1796490076867
+  },
+  {
+    "word": "slit",
+    "phonetic": "/ˈslɪt/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A narrow cut or opening; a slot.\nnoun: The opening of the vagina.\nverb: To cut a narrow opening.\nverb: To split into strips by lengthwise cuts.\nadjective: Having a cut narrow opening",
+    "example": "He slit the bag open and the rice began pouring out.",
+    "usage": [],
+    "context": "A new generation of seedlings have been bred and tested to see if they can withstand the fungus by cutting a small slit on the bark and injecting a tiny amount of the pathogen.",
+    "addedAt": 1796568339470
+  },
+  {
+    "word": "pathogen",
+    "phonetic": "/ˈpæθədʒn̩/",
+    "partOfSpeech": "noun",
+    "definition": "noun: Any organism or substance, especially a microorganism, capable of causing disease, such as bacteria, viruses, protozoa or fungi. Microorganisms are not considered to be pathogenic until they have reached a population size that is large enough to cause disease.",
+    "example": "",
+    "usage": [],
+    "context": "A new generation of seedlings have been bred and tested to see if they can withstand the fungus by cutting a small slit on the bark and injecting a tiny amount of the pathogen.",
+    "addedAt": 1796568350485
+  },
+  {
+    "word": "susceptible",
+    "phonetic": "/səˈsɛptɪbl̩/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A person who is vulnerable to being infected by a certain disease\nadjective: Likely to be affected by something\nadjective: Easily influenced or tricked; credulous",
+    "example": "He was susceptible to minor ailments.",
+    "usage": [
+      "A properly prepared surface is susceptible of an enduring paint job."
+    ],
+    "context": "‘You return in four to six weeks and trees that are resistant show no symptoms, whereas those that are susceptible show leaf loss and may even have died completely.",
+    "addedAt": 1796568369853
   }
 ]
