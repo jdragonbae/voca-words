@@ -1429,5 +1429,15 @@
     "usage": [],
     "context": "Finnish police investigate smart glasses defamation cases",
     "addedAt": 1796651253013
+  },
+  {
+    "word": "provoked",
+    "phonetic": "/pɹəˈvəʊkt/",
+    "partOfSpeech": "verb",
+    "definition": "verb: To cause someone to become annoyed or angry.\nverb: To bring about a reaction.",
+    "example": "Don't provoke the dog; it may try to bite you.",
+    "usage": [],
+    "context": "In the fourth case, a suspect allegedly provoked staff while visiting a business, filmed the incident and posted it on TikTok.",
+    "addedAt": 1796651381715
   }
 ]
