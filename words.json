@@ -1086,5 +1086,15 @@
     ],
     "context": "농작물 (Crop)",
     "addedAt": 1796715794454
+  },
+  {
+    "word": "equator",
+    "phonetic": "/ɪˈkweɪ.tə/",
+    "partOfSpeech": "noun",
+    "definition": "noun: (often “the Equator”) An imaginary great circle around the Earth, equidistant from the two poles, and dividing earth's surface into the northern and southern hemisphere.\nnoun: A similar great circle on any sphere, especially on a celestial body, or on other reasonably symmetrical three-dimensional body.",
+    "example": "Slice the onion through the equator.",
+    "usage": [],
+    "context": "34The result is that it can't be grown in the northern or southern parts of the globe, only around the equator.",
+    "addedAt": 1796715861583
   }
 ]
