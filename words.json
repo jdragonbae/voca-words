@@ -1583,5 +1583,17 @@
     "usage": [],
     "context": "",
     "addedAt": 1796819940214
+  },
+  {
+    "word": "embrace",
+    "phonetic": "/ɛmˈbɹeɪs/",
+    "partOfSpeech": "noun",
+    "definition": "noun: An act of putting arms around someone and bringing the person close to the chest; a hug.\nnoun: An enclosure partially or fully surrounding someone or something.\nverb: To clasp (someone or each other) in the arms with affection; to take in the arms; to hug.\nverb: To seize (something) eagerly or with alacrity; to accept or take up with cordiality; to welcome.",
+    "example": "I wholeheartedly embrace the new legislation.",
+    "usage": [
+      "Natural philosophy embraces many sciences."
+    ],
+    "context": "People are normally quite optimistic – they will ignore bad news and embrace the good.",
+    "addedAt": 1796820006999
   }
 ]
