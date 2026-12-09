@@ -1547,5 +1547,18 @@
     "usage": [],
     "context": "",
     "addedAt": 1796819561182
+  },
+  {
+    "word": "conveyed",
+    "phonetic": "/kənˈveɪd/",
+    "partOfSpeech": "verb",
+    "definition": "verb: To move (something) from one place to another.\nverb: To take or carry (someone) from one place to another.",
+    "example": "Air conveys sound. Water is conveyed through the pipe.",
+    "usage": [
+      "to convey an impression; to convey information",
+      "He conveyed ownership of the company to his daughter."
+    ],
+    "context": "We found that perceived threat acted as a trigger for a stress reaction that made the task of processing information easier for the firefighters – but only as long as it conveyed bad news.",
+    "addedAt": 1796819763133
   }
 ]
