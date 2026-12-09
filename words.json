@@ -1595,5 +1595,17 @@
     ],
     "context": "People are normally quite optimistic – they will ignore bad news and embrace the good.",
     "addedAt": 1796820006999
+  },
+  {
+    "word": "verdict",
+    "phonetic": "/ˈvɝ.dɪkt/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A decision on an issue of fact in a civil or criminal case or an inquest.\nnoun: An opinion or judgement.",
+    "example": "The jury returned a “not guilty” verdict.",
+    "usage": [
+      "a “not out” verdict from the umpire"
+    ],
+    "context": "verdict",
+    "addedAt": 1796828292760
   }
 ]
