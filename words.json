@@ -33,7 +33,7 @@
     "word": "outbreak",
     "phonetic": "/ˈaʊtbɹeɪk/",
     "partOfSpeech": "noun",
-    "definition": "noun: An eruption; the sudden appearance of a rash, disease, etc.\nverb: To burst out.noun: An outburst or sudden eruption, especially of violence and mischief.\n\nverb: To break forth.",
+    "definition": "noun: An eruption; the sudden appearance of a rash, disease, etc.\nnoun: An outburst or sudden eruption, especially of violence and mischief.\nverb: To burst out.\nverb: To break forth.",
     "example": "Any epidemic outbreak causes understandable panic.",
     "usage": [
       "There has been an outbreak of broken windows in the street.",
@@ -1772,5 +1772,29 @@
     "usage": [],
     "context": "The digital butler is raising privacy concerns.",
     "addedAt": 1796913287023
+  },
+  {
+    "word": "fess",
+    "phonetic": "/fɛs/",
+    "partOfSpeech": "verb",
+    "definition": "verb: To confess; to admit.\nnoun: A horizontal band across the middle of the shield.\nadjective: (British dialect) Proud; conceited.\nadjective: (British dialect) Lively; active; strong.",
+    "example": "",
+    "usage": [],
+    "context": "",
+    "addedAt": 1796916641853
+  },
+  {
+    "word": "busted",
+    "phonetic": "/ˈbʌstəd/",
+    "partOfSpeech": "adjective",
+    "definition": "adjective: (often used in combination with an adjective) Having a certain type of bust (breasts; cleavage).\nverb: To break.\nverb: To arrest (someone) for a crime.",
+    "example": "I busted my cooker while trying to fix it.",
+    "usage": [
+      "He busted huge air off that jump!",
+      "He busted him down to patrolman for insubordination.",
+      "I'd like to help you, but I'm busted."
+    ],
+    "context": "",
+    "addedAt": 1796916661583
   }
 ]
