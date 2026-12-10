@@ -1740,5 +1740,17 @@
     "usage": [],
     "context": "",
     "addedAt": 1796910316215
+  },
+  {
+    "word": "invigorating",
+    "phonetic": "",
+    "partOfSpeech": "verb",
+    "definition": "verb: To impart vigor, strength, or vitality to.\nverb: To heighten or intensify.\nadjective: Giving strength, energy and vitality.",
+    "example": "Exercise is invigorating.",
+    "usage": [
+      "The cold water invigorated him."
+    ],
+    "context": "Finland's high unemployment shows its labour market has adapted poorly to external shocks and a changing economy, the Bank of Finland said in a new report on invigorating the economy.",
+    "addedAt": 1796912744075
   }
 ]
