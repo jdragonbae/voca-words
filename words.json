@@ -1796,5 +1796,17 @@
     ],
     "context": "",
     "addedAt": 1796916661583
+  },
+  {
+    "word": "altitudes",
+    "phonetic": "",
+    "partOfSpeech": "noun",
+    "definition": "noun: The absolute height of a location, usually measured from sea level.\nnoun: A vertical distance.",
+    "example": "As the altitude increases, the temperature gets lower, so remember to bring warm clothes to the mountains.",
+    "usage": [
+      "The perpendicular height of a triangle is known as its altitude."
+    ],
+    "context": "altitudes",
+    "addedAt": 1796916770004
   }
 ]
