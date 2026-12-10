@@ -1762,5 +1762,15 @@
     "usage": [],
     "context": "Educational attainment among young adults has fallen behind the other Nordic countries, and learning outcomes have weakened.",
     "addedAt": 1796912974694
+  },
+  {
+    "word": "butler",
+    "phonetic": "/ˈbʌt.lə(ɹ)/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A manservant having charge of wines and liquors.\nnoun: The chief male servant of a household who has charge of other employees, receives guests, directs the serving of meals, and performs various personal services.\nverb: To buttle, to dispense wines or liquors; to take the place of a butler.",
+    "example": "",
+    "usage": [],
+    "context": "The digital butler is raising privacy concerns.",
+    "addedAt": 1796913287023
   }
 ]
