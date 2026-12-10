@@ -1640,5 +1640,29 @@
     "usage": [],
     "context": "Kim Geon-hak, whose identity was released by police, offered an explanation for the accusations he faces for the first time during questioning on Tuesday.",
     "addedAt": 1796906721438
+  },
+  {
+    "word": "trespassing",
+    "phonetic": "",
+    "partOfSpeech": "verb",
+    "definition": "verb: To commit an offence; to sin.\nverb: To offend against, to wrong (someone).\nnoun: Unauthorized entry to private property",
+    "example": "to trespass upon the time or patience of another",
+    "usage": [
+      "The dean trespassed the streaker from his university."
+    ],
+    "context": "They also added a trespassing charge over his unauthorized entry into the school.",
+    "addedAt": 1796906808928
+  },
+  {
+    "word": "indicted",
+    "phonetic": "",
+    "partOfSpeech": "verb",
+    "definition": "verb: To accuse of wrongdoing; charge.\nverb: To make a formal accusation or indictment for a crime against (a party) by the findings of a jury, especially a grand jury.",
+    "example": "a book that indicts modern values",
+    "usage": [
+      "his former manager was indicted for fraud"
+    ],
+    "context": "Kim had been previously indicted for stalking an employee at the school, though that victim was not at the stabbing scene last month.",
+    "addedAt": 1796906860956
   }
 ]
