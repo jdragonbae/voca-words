@@ -1674,5 +1674,17 @@
     "usage": [],
     "context": "An appellate panel at the court is scheduled to hear his request on Wednesday morning.",
     "addedAt": 1796907113995
+  },
+  {
+    "word": "preceding",
+    "phonetic": "/pɹiːˈsiːdɪŋ/",
+    "partOfSpeech": "verb",
+    "definition": "verb: To go before, go in front of.\nverb: To cause to be preceded; to preface; to introduce.\nadjective: Occurring before or in front of something else, in time, place, rank or sequence.",
+    "example": "Cultural genocide precedes physical genocide.",
+    "usage": [
+      "On the preceding Monday Shobana had gone on vacation."
+    ],
+    "context": "Investigators found that Kim had carefully prepared for the attack by scouting the area around the school three times in the preceding week, disguising himself as a delivery worker to gain entry more easily, and bringing two knives with the intention of killing, police said.",
+    "addedAt": 1796907195155
   }
 ]
