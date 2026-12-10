@@ -1696,5 +1696,29 @@
     "usage": [],
     "context": "",
     "addedAt": 1796908764533
+  },
+  {
+    "word": "polished",
+    "phonetic": "/ˈpɒlɪʃt/",
+    "partOfSpeech": "verb",
+    "definition": "verb: To shine; to make a surface very smooth or shiny by rubbing, cleaning, or grinding.\nverb: To refine; remove imperfections from.\nadjective: Made smooth or shiny by polishing.\nadjective: Refined, elegant.",
+    "example": "He polished up the chrome until it gleamed.",
+    "usage": [
+      "The band has polished its performance since the last concert.",
+      "Steel polishes well.",
+      "polished shoes"
+    ],
+    "context": "",
+    "addedAt": 1796909798664
+  },
+  {
+    "word": "measles",
+    "phonetic": "/ˈmiːzəlz/",
+    "partOfSpeech": "noun",
+    "definition": "noun: Rubeola, an acute highly contagious disease, often of childhood, caused by Measles virus, of genus Morbillivirus, featuring a spreading red skin rash, fever, runny nose, cough and red eyes\nnoun: Any of several other similar diseases, such as German measles.",
+    "example": "",
+    "usage": [],
+    "context": "",
+    "addedAt": 1796909845564
   }
 ]
