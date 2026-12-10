@@ -1808,5 +1808,15 @@
     ],
     "context": "altitudes",
     "addedAt": 1796916770004
+  },
+  {
+    "word": "whilst",
+    "phonetic": "/hwaɪlst/",
+    "partOfSpeech": "conjunction",
+    "definition": "conjunction: (rare or literary in North America) While, at the same time.",
+    "example": "Drivers must switch off engines whilst on stand.",
+    "usage": [],
+    "context": "whilst",
+    "addedAt": 1796917130671
   }
 ]
