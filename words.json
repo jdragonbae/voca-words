@@ -1993,5 +1993,15 @@
     "usage": [],
     "context": "blurt",
     "addedAt": 1796994277850
+  },
+  {
+    "word": "transcend",
+    "phonetic": "/tɹæn(t)ˈsɛnd/",
+    "partOfSpeech": "verb",
+    "definition": "verb: To pass beyond the limits of something.\nverb: To surpass, as in intensity or power; to excel.",
+    "example": "lights in the heavens transcending the region of the clouds",
+    "usage": [],
+    "context": "",
+    "addedAt": 1796997271078
   }
 ]
