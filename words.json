@@ -1887,5 +1887,19 @@
     ],
     "context": "More than a dozen people who availed of the gang's activities were found to have been granted Finnish citizenship on fraudulent grounds.",
     "addedAt": 1796987473013
+  },
+  {
+    "word": "forged",
+    "phonetic": "/fɔːdʒd/",
+    "partOfSpeech": "verb",
+    "definition": "verb: To shape a metal by heating and hammering.\nverb: To form or create with concerted effort.\nadjective: Fake (as documents); falsified.\nadjective: Fabricated by forging or at a forge, by working hot metal",
+    "example": "The politician's recent actions are an effort to forge a relationship with undecided voters.",
+    "usage": [
+      "He had to forge his ex-wife's signature.  The jury learned the documents had been forged.",
+      "The party of explorers forged through the thick underbrush.",
+      "With seconds left in the race, the runner forged into first place."
+    ],
+    "context": "The criminal gang is suspected of obtaining forged passports and ID cards in and outside of Finland.",
+    "addedAt": 1796987685685
   }
 ]
