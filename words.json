@@ -1874,5 +1874,18 @@
     "usage": [],
     "context": "",
     "addedAt": 1796987353010
+  },
+  {
+    "word": "availed",
+    "phonetic": "",
+    "partOfSpeech": "verb",
+    "definition": "verb: To turn to the advantage of.\nverb: To be of service to.",
+    "example": "I availed myself of the opportunity.",
+    "usage": [
+      "Artifices will not avail the sinner in the day of judgment.",
+      "Medicines will not avail to halt the disease."
+    ],
+    "context": "More than a dozen people who availed of the gang's activities were found to have been granted Finnish citizenship on fraudulent grounds.",
+    "addedAt": 1796987473013
   }
 ]
