@@ -1911,5 +1911,19 @@
     "usage": [],
     "context": "In addition, the method for calculating the required income for a student to live in Finland will be set out by a government decree.",
     "addedAt": 1796988502007
+  },
+  {
+    "word": "draw up",
+    "phonetic": "",
+    "partOfSpeech": "verb",
+    "definition": "verb: To compose (a document), especially following a standard form.\nverb: To arrange in order or formation.",
+    "example": "I asked my lawyer to draw up a new will.",
+    "usage": [
+      "Sergeant, please draw the men up in ranks of three.",
+      "Draw up the carriage just around the corner!",
+      "The tractor drew up alongside the haystack."
+    ],
+    "context": "Finnish government MPs draw up \"Christmas gift money\" wish list",
+    "addedAt": 1796988730770
   }
 ]
