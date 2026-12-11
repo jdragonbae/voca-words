@@ -1935,5 +1935,15 @@
     "usage": [],
     "context": "Parliament's finance committee has finalised this year's proposed allocation of so-called \"Christmas gift money\", a procedure which allows coalition party MPs to add discretionary suggestions to next year's state budget.",
     "addedAt": 1796988846350
+  },
+  {
+    "word": "constituencies",
+    "phonetic": "/kənˈstɪtjuənsɨz/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A district represented by one or more elected officials.\nnoun: (collective) The voters within such a district.",
+    "example": "John was elected to parliament from the Bedford constituency.",
+    "usage": [],
+    "context": "Usually, these funds are directed towards various projects in the home constituencies of government party MPs, and often in their hometowns.",
+    "addedAt": 1796988930336
   }
 ]
