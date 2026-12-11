@@ -1901,5 +1901,15 @@
     ],
     "context": "The criminal gang is suspected of obtaining forged passports and ID cards in and outside of Finland.",
     "addedAt": 1796987685685
+  },
+  {
+    "word": "decree",
+    "phonetic": "/dɪˈkɹiː/",
+    "partOfSpeech": "noun",
+    "definition": "noun: An edict or law.\nnoun: The judicial decision in a litigated cause rendered by a court of equity.\nverb: To command by a decree.",
+    "example": "A court decrees a restoration of property.",
+    "usage": [],
+    "context": "In addition, the method for calculating the required income for a student to live in Finland will be set out by a government decree.",
+    "addedAt": 1796988502007
   }
 ]
