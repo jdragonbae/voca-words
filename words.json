@@ -33,7 +33,7 @@
     "word": "outbreak",
     "phonetic": "/ˈaʊtbɹeɪk/",
     "partOfSpeech": "noun",
-    "definition": "noun: An eruption; the sudden appearance of a rash, disease, etc.\nnoun: An outburst or sudden eruption, especially of violence and mischief.\nverb: To burst out.\nverb: To break forth.",
+    "definition": "noun: An eruption; the sudden appearance of a rash, disease, etc.\nverb: To burst out.noun: An outburst or sudden eruption, especially of violence and mischief.\n\nverb: To break forth.",
     "example": "Any epidemic outbreak causes understandable panic.",
     "usage": [
       "There has been an outbreak of broken windows in the street.",
@@ -867,6 +867,16 @@
     "addedAt": 1795707897393
   },
   {
+    "word": "doctorate",
+    "phonetic": "/ˈdɒk.tə.ɹeɪt/",
+    "partOfSpeech": "noun",
+    "definition": "noun: The highest degree awarded by a university faculty.\nverb: To make (someone) into a doctor.",
+    "example": "",
+    "usage": [],
+    "context": "She holds a master’s degree in mathematics from Yale University and a doctorate in music from the University of Toronto.",
+    "addedAt": 1795980994364
+  },
+  {
     "word": "redacted",
     "phonetic": "",
     "partOfSpeech": "verb",
@@ -1012,6 +1022,837 @@
     "addedAt": 1796065682494
   },
   {
+    "word": "succumbed",
+    "phonetic": "",
+    "partOfSpeech": "verb",
+    "definition": "verb: To yield to an overpowering force or overwhelming desire.\nverb: To give up, or give in.",
+    "example": "Thai culture as in many other Asian cultures, is succumbing to the influence of westernization.",
+    "usage": [
+      "succumb to pneumonia"
+    ],
+    "context": "The key, Russell says, is to identify and study those trees that have survived and work out why they stood tall when millions of others succumbed.",
+    "addedAt": 1796136536384
+  },
+  {
+    "word": "hedgerows",
+    "phonetic": "",
+    "partOfSpeech": "noun",
+    "definition": "noun: A row of closely planted bushes or trees forming a hedge",
+    "example": "",
+    "usage": [],
+    "context": "Today, elms still exist in the southern English countryside but mostly only in low hedgerows between fields.",
+    "addedAt": 1796138444120
+  },
+  {
+    "word": "redundancies",
+    "phonetic": "",
+    "partOfSpeech": "noun",
+    "definition": "noun: The state of being redundant\nnoun: A superfluity; something redundant or excessive; a needless repetition in language",
+    "example": "",
+    "usage": [],
+    "context": "Telia announces over 300 redundancies in Finland",
+    "addedAt": 1796203632093
+  },
+  {
+    "word": "outset",
+    "phonetic": "/ˈaʊtsɛt/",
+    "partOfSpeech": "noun",
+    "definition": "noun: The beginning or initial stage of something.\nverb: (CSS) To cause (a design element) to extend around the outside of something else, the opposite of being inset.",
+    "example": "He agreed and understood from the outset, so don't bother explaining again.",
+    "usage": [],
+    "context": "",
+    "addedAt": 1796203773322
+  },
+  {
+    "word": "couriers",
+    "phonetic": "",
+    "partOfSpeech": "noun",
+    "definition": "noun: A person who looks after and guides tourists\nnoun: A person who delivers messages\nverb: To deliver by courier.",
+    "example": "We'll have the contract couriered to you.",
+    "usage": [],
+    "context": "Inside Wolt's world — Couriers and restaurants struggle as bosses get richer",
+    "addedAt": 1796203868726
+  },
+  {
+    "word": "endeavour",
+    "phonetic": "/ɪnˈdɛv.ə/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A sincere attempt; a determined or assiduous effort towards a specific goal; assiduous or persistent activity.\nverb: To exert oneself.\nverb: To attempt through application of effort (to do something); to try strenuously.",
+    "example": "",
+    "usage": [],
+    "context": "",
+    "addedAt": 1796204503374
+  },
+  {
+    "word": "quirky",
+    "phonetic": "",
+    "partOfSpeech": "adjective",
+    "definition": "adjective: Given to quirks or idiosyncrasies; strange in a somewhat silly, awkward manner, potentially cute.",
+    "example": "She has a quirky laugh.",
+    "usage": [],
+    "context": "quirky",
+    "addedAt": 1796234847724
+  },
+  {
+    "word": "specimens",
+    "phonetic": "/ˈspɛsɪmɪnz/",
+    "partOfSpeech": "noun",
+    "definition": "noun: An individual instance that represents a class; an example.\nnoun: A sample, especially one used for diagnostic analysis.",
+    "example": "early specimens of the art of Picasso",
+    "usage": [],
+    "context": "Yet mature specimens have been identified, in counties such as Cambridgeshire, that are hundreds of years old, and have mysteriously escaped the epidemic.",
+    "addedAt": 1796251571593
+  },
+  {
+    "word": "counties",
+    "phonetic": "/ˈkaʊntiz/",
+    "partOfSpeech": "noun",
+    "definition": "noun: The land ruled by a count or a countess.\nnoun: An administrative region of various countries, including Bhutan, Canada, China, Croatia, Ireland, Japan, New Zealand, Norway, Poland, Romania, South Korea, Sweden, the United Kingdom, and 48 of the 50 United States (excluding Alaska and Louisiana).",
+    "example": "He can't come; he's up in the county for agg assault.",
+    "usage": [],
+    "context": "Yet mature specimens have been identified, in counties such as Cambridgeshire, that are hundreds of years old, and have mysteriously escaped the epidemic.",
+    "addedAt": 1796252173362
+  },
+  {
+    "word": "pampered",
+    "phonetic": "",
+    "partOfSpeech": "verb",
+    "definition": "verb: To treat with excessive care, attention or indulgence.\nverb: To feed luxuriously.",
+    "example": "",
+    "usage": [],
+    "context": "Aparently a lot of Chinese netizens have been commenting that its a wider problem in China of these single child families who have been pampered their whole lives, ending up selfish and narcissistic, then get put outside their comfort zone and can't function without the bubblewrap of their mommy and",
+    "addedAt": 1796298205569
+  },
+  {
+    "word": "districts",
+    "phonetic": "/ˈdɪstɹɪkts/",
+    "partOfSpeech": "noun",
+    "definition": "noun: An administrative division of an area.\nnoun: An area or region marked by some distinguishing feature.\nverb: To divide into administrative or other districts.",
+    "example": "the Soho district of London",
+    "usage": [
+      "the Lake District in Cumbria",
+      "South Oxfordshire District Council"
+    ],
+    "context": "Working districts",
+    "addedAt": 1796385341161
+  },
+  {
+    "word": "aggravated",
+    "phonetic": "",
+    "partOfSpeech": "verb",
+    "definition": "verb: To make (an offence) worse or more severe; to increase in offensiveness or heinousness.\nverb: (by extension) To make worse; to exacerbate.\nadjective: Having been the subject of aggravation; frustrated and angry.",
+    "example": "He aggravated the story.",
+    "usage": [],
+    "context": "The couple is suspected of the aggravated deprivation of liberty of their children, having allegedly taken them from a child protection unit without permission in May 2024.",
+    "addedAt": 1796387820182
+  },
+  {
+    "word": "deprivation",
+    "phonetic": "/dɛp.ɹɪ.veɪʃən/",
+    "partOfSpeech": "noun",
+    "definition": "noun: The act of depriving, dispossessing, or bereaving; the act of deposing or divesting of some dignity.\nnoun: The state of being deprived",
+    "example": "He was suffering from deprivation of sleep.",
+    "usage": [],
+    "context": "The couple is suspected of the aggravated deprivation of liberty of their children, having allegedly taken them from a child protection unit without permission in May 2024.",
+    "addedAt": 1796387840535
+  },
+  {
+    "word": "disputed",
+    "phonetic": "/dɪsˈpjuːtɪd/",
+    "partOfSpeech": "verb",
+    "definition": "verb: To contend in argument; to argue against something maintained, upheld, or claimed, by another\nverb: To make a subject of disputation; to argue pro and con; to discuss\nadjective: Argued; not certain, agreed upon, or accepted.",
+    "example": "Some residents disputed the proposal, saying it was based more on emotion than fact.",
+    "usage": [
+      "to dispute assertions or arguments",
+      "The theory, though common, was widely disputed."
+    ],
+    "context": "However, ICE agents disputed this.",
+    "addedAt": 1796394789463
+  },
+  {
+    "word": "barred",
+    "phonetic": "/ˈbɑː(ɹ)d/",
+    "partOfSpeech": "verb",
+    "definition": "verb: To obstruct the passage of (someone or something).\nverb: To prohibit.\nadjective: Having bars; striped.\nadjective: Prevented, either by a physical barrier or by conditions.",
+    "example": "Our way was barred by a huge rockfall.",
+    "usage": [
+      "I couldn't get into the nightclub because I had been barred.",
+      "bar the door",
+      "He is barred by term limits from running for a third term in office."
+    ],
+    "context": "Either way, she would be barred from returning for ten years.",
+    "addedAt": 1796394829208
+  },
+  {
+    "word": "custody",
+    "phonetic": "/ˈkʌstədiː/",
+    "partOfSpeech": "noun",
+    "definition": "noun: The legal right to take care of something or somebody, especially children.\nnoun: Temporary possession or care of somebody else's property.",
+    "example": "The court awarded custody to the child's father.",
+    "usage": [
+      "I couldn't pay the bill and now my passport is in custody of the hotel management.",
+      "He was mistreated while in police custody.",
+      "The Custody of the Holy Land includes the monasteries of Bethlehem, Nazareth, and Jerusalem."
+    ],
+    "context": "Agents handcuffed her and took her into custody.",
+    "addedAt": 1796394871359
+  },
+  {
+    "word": "resembles",
+    "phonetic": "",
+    "partOfSpeech": "verb",
+    "definition": "verb: To be like or similar to (something); to represent as similar.\nverb: To compare; to regard as similar, to liken.",
+    "example": "The twins resemble each other.",
+    "usage": [],
+    "context": "Detention centre resembles prison",
+    "addedAt": 1796394932903
+  },
+  {
+    "word": "detention",
+    "phonetic": "/dɪˈtɛnʃən/",
+    "partOfSpeech": "noun",
+    "definition": "noun: The act of detaining or the state of being detained.\nnoun: A temporary state of custody or confinement, especially of a prisoner awaiting trial, or of a student being punished.",
+    "example": "",
+    "usage": [],
+    "context": "Detention centre resembles prison",
+    "addedAt": 1796394937569
+  },
+  {
+    "word": "a close second",
+    "phonetic": "",
+    "partOfSpeech": "",
+    "definition": "",
+    "example": "",
+    "usage": [],
+    "context": "For centuries, elm ran a close second to oak as the hardwood tree of choice in Britain and was in many instances the most prominent tree in the landscape.",
+    "addedAt": 1796402533099
+  },
+  {
+    "word": "crates",
+    "phonetic": "/kɹeɪts/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A large open box or basket, used especially to transport fragile goods.\nnoun: (mildly) A vehicle (car, aircraft, spacecraft, etc.) seen as unreliable.\nverb: To put into a crate.\nverb: To keep in a crate.",
+    "example": "",
+    "usage": [],
+    "context": "In the 18th century, it was planted more widely and its wood was used for items such as storage crates and flooring.",
+    "addedAt": 1796402663025
+  },
+  {
+    "word": "flooring",
+    "phonetic": "",
+    "partOfSpeech": "verb",
+    "definition": "verb: To cover or furnish with a floor.\nverb: To strike down or lay level with the floor; to knock down.\nnoun: A floor.\nnoun: A material used to make floors.",
+    "example": "floor a house with pine boards",
+    "usage": [
+      "As soon as our driver saw an insurgent in a car holding a detonation device, he floored the pedal and was 2,000 feet away when that car bomb exploded. We escaped certain death in the nick of time!",
+      "Floored or crushed by him. — Coleridge",
+      "We were floored by his confession."
+    ],
+    "context": "In the 18th century, it was planted more widely and its wood was used for items such as storage crates and flooring.",
+    "addedAt": 1796402683900
+  },
+  {
+    "word": "keel",
+    "phonetic": "",
+    "partOfSpeech": "noun",
+    "definition": "noun: Red chalk; ruddle.\nverb: To mark with ruddle.",
+    "example": "Smoking kills more people each year than alcohol and drugs combined.",
+    "usage": [
+      "He killed the engine and turned off the headlights, but remained in the car, waiting.",
+      "My computer wouldn't respond until I killed some of the running processes.",
+      "That joke always kills me."
+    ],
+    "context": "It was also suitable for items that experienced high levels of impact and was used to build the keel of the 19th-century sailing ship Cutty Sark as well as mining equipment.",
+    "addedAt": 1796402898841
+  },
+  {
+    "word": "abhorrent",
+    "phonetic": "/æbˈ(h)ɒɹ.ənt/",
+    "partOfSpeech": "adjective",
+    "definition": "adjective: Inconsistent with, or far removed from, something; strongly opposed\nadjective: Contrary to something; discordant.",
+    "example": "abhorrent thoughts",
+    "usage": [],
+    "context": "Absolutely abhorrent.",
+    "addedAt": 1796484717042
+  },
+  {
+    "word": "primal",
+    "phonetic": "/ˈpɹaɪməl/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A primal cut (of meat).\nverb: To take part in primal therapy.\nadjective: Being the first in time or in history.\nadjective: Of greatest importance; primary.",
+    "example": "primal man",
+    "usage": [],
+    "context": "I do feel like large portions of these types of criminals have such poor intelligence that they really can’t think past primal impulse and basic thoughts.",
+    "addedAt": 1796485326319
+  },
+  {
+    "word": "impulse",
+    "phonetic": "/ˈɪmpʌls/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A thrust; a push; a sudden force that impels.\nnoun: A wish or urge, particularly a sudden one prompting action.\nverb: To impel; to incite.",
+    "example": "The impulse to learn drove me to study night and day.",
+    "usage": [
+      "The total impulse from the impact will depend on the kinetic energy of the bullet."
+    ],
+    "context": "I do feel like large portions of these types of criminals have such poor intelligence that they really can’t think past primal impulse and basic thoughts.",
+    "addedAt": 1796485331263
+  },
+  {
+    "word": "precarious",
+    "phonetic": "/pɹəˈkɛəɹi.əs/",
+    "partOfSpeech": "adjective",
+    "definition": "adjective: Dangerously insecure or unstable; perilous.\nadjective: Depending on the intention of another.",
+    "example": "",
+    "usage": [],
+    "context": "However, the situation is precarious.",
+    "addedAt": 1796487028122
+  },
+  {
+    "word": "ingrained",
+    "phonetic": "",
+    "partOfSpeech": "verb",
+    "definition": "verb: To dye with a fast or lasting colour.\nverb: To make (something) deeply part of something else.\nadjective: Being an element; present in the essence of a thing\nadjective: Fixed, established",
+    "example": "The dirt was deeply ingrained in the carpet.",
+    "usage": [],
+    "context": "Given how ingrained elm is in British culture, it’s unsurprising the tree has many advocates.",
+    "addedAt": 1796488804132
+  },
+  {
+    "word": "unfold",
+    "phonetic": "/ʌnˈfəʊld/",
+    "partOfSpeech": "noun",
+    "definition": "noun: In functional programming, a kind of higher-order function that is the opposite of a fold.\nverb: To undo a folding.\nverb: To turn out; to happen; to develop.",
+    "example": "to unfold a map; to unfold a tablecloth; she unpacks the new dress and unfolds it carefully",
+    "usage": [
+      "to unfold one's designs;  to unfold the principles of a science",
+      "to unfold sheep"
+    ],
+    "context": "‘I saw Dutch elm disease unfold as a small boy,’ he says.",
+    "addedAt": 1796488925243
+  },
+  {
+    "word": "march",
+    "phonetic": "/mɑːtʃ/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A formal, rhythmic way of walking, used especially by soldiers, bands and in ceremonies.\nnoun: A political rally or parade\nverb: To walk with long, regular strides, as a soldier does.\nverb: To cause someone to walk somewhere.",
+    "example": "the march of time",
+    "usage": [],
+    "context": "‘The beetles can just march in if we’re not careful, as the threat is right on our doorstep,’ says Bourne.",
+    "addedAt": 1796489091516
+  },
+  {
+    "word": "doorstep",
+    "phonetic": "",
+    "partOfSpeech": "noun",
+    "definition": "noun: An outside step leading up to the door of a building, usually a home.\nnoun: One's immediate neighbourhood or locality.\nverb: To visit one household after another to solicit sales, charitable donations, political support, etc.\nverb: To corner somebody for an unexpected interview.",
+    "example": "On one's doorstep.",
+    "usage": [
+      "They want to build the prison right on our doorstep; it will only be half a mile away and being that close scares me."
+    ],
+    "context": "‘The beetles can just march in if we’re not careful, as the threat is right on our doorstep,’ says Bourne.",
+    "addedAt": 1796489156551
+  },
+  {
+    "word": "appear",
+    "phonetic": "/əˈpiːɹ/",
+    "partOfSpeech": "verb",
+    "definition": "verb: To come or be in sight; to be in view; to become visible.\nverb: To come before the public.",
+    "example": "A great writer appeared at that time.",
+    "usage": [
+      "He appeared quite happy with the result."
+    ],
+    "context": "Local factors appear to have contributed to their survival.",
+    "addedAt": 1796489847822
+  },
+  {
+    "word": "determined",
+    "phonetic": "/dɪˈtɜːmɪnd/",
+    "partOfSpeech": "verb",
+    "definition": "verb: To set the boundaries or limits of.\nverb: To ascertain definitely; to figure out, find out, or conclude by analyzing, calculating, or investigating.\nadjective: Decided; resolute, possessing much determination.",
+    "example": "The news of his father's illness determined him to depart immediately.",
+    "usage": [
+      "The court has determined the cause.",
+      "I determined to go home at once.",
+      "I'm determined to get a good grade on my exam."
+    ],
+    "context": "Strong winds from the sea make it difficult for the determined elm bark beetle to attack this coastal city’s elm population.",
+    "addedAt": 1796490076867
+  },
+  {
+    "word": "slit",
+    "phonetic": "/ˈslɪt/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A narrow cut or opening; a slot.\nnoun: The opening of the vagina.\nverb: To cut a narrow opening.\nverb: To split into strips by lengthwise cuts.\nadjective: Having a cut narrow opening",
+    "example": "He slit the bag open and the rice began pouring out.",
+    "usage": [],
+    "context": "A new generation of seedlings have been bred and tested to see if they can withstand the fungus by cutting a small slit on the bark and injecting a tiny amount of the pathogen.",
+    "addedAt": 1796568339470
+  },
+  {
+    "word": "pathogen",
+    "phonetic": "/ˈpæθədʒn̩/",
+    "partOfSpeech": "noun",
+    "definition": "noun: Any organism or substance, especially a microorganism, capable of causing disease, such as bacteria, viruses, protozoa or fungi. Microorganisms are not considered to be pathogenic until they have reached a population size that is large enough to cause disease.",
+    "example": "",
+    "usage": [],
+    "context": "A new generation of seedlings have been bred and tested to see if they can withstand the fungus by cutting a small slit on the bark and injecting a tiny amount of the pathogen.",
+    "addedAt": 1796568350485
+  },
+  {
+    "word": "susceptible",
+    "phonetic": "/səˈsɛptɪbl̩/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A person who is vulnerable to being infected by a certain disease\nadjective: Likely to be affected by something\nadjective: Easily influenced or tricked; credulous",
+    "example": "He was susceptible to minor ailments.",
+    "usage": [
+      "A properly prepared surface is susceptible of an enduring paint job."
+    ],
+    "context": "‘You return in four to six weeks and trees that are resistant show no symptoms, whereas those that are susceptible show leaf loss and may even have died completely.",
+    "addedAt": 1796568369853
+  },
+  {
+    "word": "pyrotechnics",
+    "phonetic": "/ˌpaɪ.ɹə.ˈtɛk.nəks/",
+    "partOfSpeech": "noun",
+    "definition": "noun: The art and technology of fireworks and related military applications.\nnoun: A display of fireworks.",
+    "example": "",
+    "usage": [],
+    "context": "According to police, four of those detained were carrying pyrotechnics.",
+    "addedAt": 1796633115991
+  },
+  {
+    "word": "defamation",
+    "phonetic": "/ˌdɛfəˈmeɪʃən/",
+    "partOfSpeech": "noun",
+    "definition": "noun: The act of injuring another person's reputation by any slanderous communication, written or oral; the wrong of maliciously injuring the good name of another.",
+    "example": "",
+    "usage": [],
+    "context": "Finnish police investigate smart glasses defamation cases",
+    "addedAt": 1796651253013
+  },
+  {
+    "word": "provoked",
+    "phonetic": "/pɹəˈvəʊkt/",
+    "partOfSpeech": "verb",
+    "definition": "verb: To cause someone to become annoyed or angry.\nverb: To bring about a reaction.",
+    "example": "Don't provoke the dog; it may try to bite you.",
+    "usage": [],
+    "context": "In the fourth case, a suspect allegedly provoked staff while visiting a business, filmed the incident and posted it on TikTok.",
+    "addedAt": 1796651381715
+  },
+  {
+    "word": "condone",
+    "phonetic": "/kənˈdəʊn/",
+    "partOfSpeech": "verb",
+    "definition": "verb: To forgive, excuse or overlook (something that is considered morally wrong, offensive, or generally disliked).\nverb: To allow, accept or permit (something that is considered morally wrong, offensive, or generally disliked).",
+    "example": "",
+    "usage": [],
+    "context": "A woman blamed systemic failures, referencing slavery, racism and underserved communities while stating she did not condone the attack.",
+    "addedAt": 1796653954496
+  },
+  {
+    "word": "case",
+    "phonetic": "/keɪs/",
+    "partOfSpeech": "noun",
+    "definition": "noun: An actual event, situation, or fact.\nnoun: A given condition or state.\nverb: To propose hypothetical cases.\nadjective: The last remaining card of a particular rank.",
+    "example": "For a change, in this case, he was telling the truth.",
+    "usage": [
+      "It was one of the detective's easiest cases.  Social workers should work on a maximum of forty active cases.  The doctor told us of an interesting case he had treated that morning.",
+      "The teaching consists of theory lessons and case studies.",
+      "The accusative case canonically indicates a direct object.  Latin has six cases, and remnants of a seventh."
+    ],
+    "context": "’ For her, the environmental case for reintroducing elm is strong.",
+    "addedAt": 1796656517854
+  },
+  {
+    "word": "wary",
+    "phonetic": "/ˈwɛəɹ.i/",
+    "partOfSpeech": "adjective",
+    "definition": "adjective: Cautious of danger; carefully watching and guarding against deception, trickery, and dangers; suspiciously prudent\nadjective: Characterized by caution; guarded; careful; on one's guard",
+    "example": "He is wary of dogs.",
+    "usage": [],
+    "context": "Others are more wary.",
+    "addedAt": 1796657118900
+  },
+  {
+    "word": "crop",
+    "phonetic": "/kɹɒp/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A plant, especially a cereal, grown to be harvested as food, livestock fodder or fuel or for any other economic purpose.\nnoun: The natural production for a specific year, particularly of plants.\nverb: To remove the top end of something, especially a plant.\nverb: To mow, reap or gather.",
+    "example": "the farmer had lots of crops to sell at the market",
+    "usage": [
+      "it was a good crop of lambs that year",
+      "a crop of ideas",
+      "Like in chicken pox."
+    ],
+    "context": "농작물 (Crop)",
+    "addedAt": 1796715794454
+  },
+  {
+    "word": "equator",
+    "phonetic": "/ɪˈkweɪ.tə/",
+    "partOfSpeech": "noun",
+    "definition": "noun: (often “the Equator”) An imaginary great circle around the Earth, equidistant from the two poles, and dividing earth's surface into the northern and southern hemisphere.\nnoun: A similar great circle on any sphere, especially on a celestial body, or on other reasonably symmetrical three-dimensional body.",
+    "example": "Slice the onion through the equator.",
+    "usage": [],
+    "context": "34The result is that it can't be grown in the northern or southern parts of the globe, only around the equator.",
+    "addedAt": 1796715861583
+  },
+  {
+    "word": "preparedness",
+    "phonetic": "",
+    "partOfSpeech": "noun",
+    "definition": "noun: The state of being prepared.\nnoun: Precautionary measures in the face of potential disasters.",
+    "example": "preparedness for an exam",
+    "usage": [],
+    "context": "\"We live in uncertain times\" — Every household getting preparedness booklet",
+    "addedAt": 1796738889672
+  },
+  {
+    "word": "lid",
+    "phonetic": "/lɪd/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A thin skin membrane that covers and moves over an eye.\nverb: To put a lid on (something).",
+    "example": "",
+    "usage": [],
+    "context": "During a water outage, a bucket with a lid can be used as a toilet.",
+    "addedAt": 1796739115824
+  },
+  {
+    "word": "shrub",
+    "phonetic": "/ʃɹʌb/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A woody plant smaller than a tree, and usually with several stems from the same base.\nverb: To lop; to prune.\nverb: (Kenyan English) To mispronounce a word by replacing its consonant sound(s) with another or others of a similar place of articulation.",
+    "example": "",
+    "usage": [],
+    "context": "Another possibility is a desert shrub grown in Mexico and Texas, which is also...",
+    "addedAt": 1796801265020
+  },
+  {
+    "word": "peripherals",
+    "phonetic": "",
+    "partOfSpeech": "noun",
+    "definition": "noun: A peripheral device.\nnoun: Perhipheral vision.",
+    "example": "",
+    "usage": [],
+    "context": "Usually we send out a standard 14 or 16 inch laptop so you’ll have to let me know what works for you and if you need any peripherals.",
+    "addedAt": 1796806557491
+  },
+  {
+    "word": "weigh up",
+    "phonetic": "",
+    "partOfSpeech": "verb",
+    "definition": "verb: To assess a person or situation",
+    "example": "She looked at him carefully, trying to weigh him up. Was he really telling the truth?",
+    "usage": [],
+    "context": "",
+    "addedAt": 1796819561182
+  },
+  {
+    "word": "conveyed",
+    "phonetic": "/kənˈveɪd/",
+    "partOfSpeech": "verb",
+    "definition": "verb: To move (something) from one place to another.\nverb: To take or carry (someone) from one place to another.",
+    "example": "Air conveys sound. Water is conveyed through the pipe.",
+    "usage": [
+      "to convey an impression; to convey information",
+      "He conveyed ownership of the company to his daughter."
+    ],
+    "context": "We found that perceived threat acted as a trigger for a stress reaction that made the task of processing information easier for the firefighters – but only as long as it conveyed bad news.",
+    "addedAt": 1796819763133
+  },
+  {
+    "word": "likelihood",
+    "phonetic": "/ˈlaɪklihʊd/",
+    "partOfSpeech": "noun",
+    "definition": "noun: The probability of a specified outcome; the chance of something happening; probability; the state or degree of being probable.\nnoun: The probability that some fixed outcome was generated by a random distribution with a specific parameter.",
+    "example": "In all likelihood the meeting will be cancelled.",
+    "usage": [
+      "\"There is no likelihood between pure light and black darkness, or between righteousness and reprobation.\" (Sir W. Raleigh)",
+      "\"What of his heart perceive you in his face by any likelihood he showed to-day ?\" (Shak)"
+    ],
+    "context": "",
+    "addedAt": 1796819843344
+  },
+  {
+    "word": "vigilant",
+    "phonetic": "/ˈvɪdʒɪlənt/",
+    "partOfSpeech": "adjective",
+    "definition": "adjective: Watchful, especially for danger or disorder; alert; wary",
+    "example": "Be vigilant for signs of disease in your garden.",
+    "usage": [],
+    "context": "",
+    "addedAt": 1796819940214
+  },
+  {
+    "word": "embrace",
+    "phonetic": "/ɛmˈbɹeɪs/",
+    "partOfSpeech": "noun",
+    "definition": "noun: An act of putting arms around someone and bringing the person close to the chest; a hug.\nnoun: An enclosure partially or fully surrounding someone or something.\nverb: To clasp (someone or each other) in the arms with affection; to take in the arms; to hug.\nverb: To seize (something) eagerly or with alacrity; to accept or take up with cordiality; to welcome.",
+    "example": "I wholeheartedly embrace the new legislation.",
+    "usage": [
+      "Natural philosophy embraces many sciences."
+    ],
+    "context": "People are normally quite optimistic – they will ignore bad news and embrace the good.",
+    "addedAt": 1796820006999
+  },
+  {
+    "word": "verdict",
+    "phonetic": "/ˈvɝ.dɪkt/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A decision on an issue of fact in a civil or criminal case or an inquest.\nnoun: An opinion or judgement.",
+    "example": "The jury returned a “not guilty” verdict.",
+    "usage": [
+      "a “not out” verdict from the umpire"
+    ],
+    "context": "verdict",
+    "addedAt": 1796828292760
+  },
+  {
+    "word": "overwhelming",
+    "phonetic": "/ˌəʊvəˈwɛlmɪŋ/",
+    "partOfSpeech": "verb",
+    "definition": "verb: To engulf, surge over and submerge.\nverb: To overpower, crush.\nnoun: A situation of being overwhelmed.\nadjective: Overpowering, staggering, or irresistibly strong.\nadjective: Very great or intense.",
+    "example": "The dinghy was overwhelmed by the great wave.",
+    "usage": [
+      "In December 1939 the Soviet Union attacked Finland with overwhelming force.",
+      "He was overwhelmed with guilt."
+    ],
+    "context": "",
+    "addedAt": 1796890250885
+  },
+  {
+    "word": "dissertation",
+    "phonetic": "/ˌdɪsəˈteɪʃən/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A formal exposition of a subject, especially a research paper that students write in order to complete the requirements for a doctoral degree; a thesis.\nnoun: A lengthy lecture on a subject; a treatise; a discourse; a sermon.",
+    "example": "",
+    "usage": [],
+    "context": "",
+    "addedAt": 1796895153438
+  },
+  {
+    "word": "accusations",
+    "phonetic": "",
+    "partOfSpeech": "noun",
+    "definition": "noun: The act of accusing.\nnoun: A formal charge brought against a person in a court of law.",
+    "example": "",
+    "usage": [],
+    "context": "Kim Geon-hak, whose identity was released by police, offered an explanation for the accusations he faces for the first time during questioning on Tuesday.",
+    "addedAt": 1796906721438
+  },
+  {
+    "word": "trespassing",
+    "phonetic": "",
+    "partOfSpeech": "verb",
+    "definition": "verb: To commit an offence; to sin.\nverb: To offend against, to wrong (someone).\nnoun: Unauthorized entry to private property",
+    "example": "to trespass upon the time or patience of another",
+    "usage": [
+      "The dean trespassed the streaker from his university."
+    ],
+    "context": "They also added a trespassing charge over his unauthorized entry into the school.",
+    "addedAt": 1796906808928
+  },
+  {
+    "word": "indicted",
+    "phonetic": "",
+    "partOfSpeech": "verb",
+    "definition": "verb: To accuse of wrongdoing; charge.\nverb: To make a formal accusation or indictment for a crime against (a party) by the findings of a jury, especially a grand jury.",
+    "example": "a book that indicts modern values",
+    "usage": [
+      "his former manager was indicted for fraud"
+    ],
+    "context": "Kim had been previously indicted for stalking an employee at the school, though that victim was not at the stabbing scene last month.",
+    "addedAt": 1796906860956
+  },
+  {
+    "word": "appellate",
+    "phonetic": "/əˈpɛlət/",
+    "partOfSpeech": "adjective",
+    "definition": "adjective: That can be (legally) appealed to, especially of a court that hears appeals of decisions by a lower court.",
+    "example": "",
+    "usage": [],
+    "context": "An appellate panel at the court is scheduled to hear his request on Wednesday morning.",
+    "addedAt": 1796907113995
+  },
+  {
+    "word": "preceding",
+    "phonetic": "/pɹiːˈsiːdɪŋ/",
+    "partOfSpeech": "verb",
+    "definition": "verb: To go before, go in front of.\nverb: To cause to be preceded; to preface; to introduce.\nadjective: Occurring before or in front of something else, in time, place, rank or sequence.",
+    "example": "Cultural genocide precedes physical genocide.",
+    "usage": [
+      "On the preceding Monday Shobana had gone on vacation."
+    ],
+    "context": "Investigators found that Kim had carefully prepared for the attack by scouting the area around the school three times in the preceding week, disguising himself as a delivery worker to gain entry more easily, and bringing two knives with the intention of killing, police said.",
+    "addedAt": 1796907195155
+  },
+  {
+    "word": "dinghy",
+    "phonetic": "/ˈdɪŋ(ɡ)i/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A small open boat, propelled by oars or paddles, carried as a tender, lifeboat, or pleasure craft on a ship.\nnoun: An inflatable rubber life raft.\nverb: To travel by dinghy.",
+    "example": "",
+    "usage": [],
+    "context": "",
+    "addedAt": 1796908764533
+  },
+  {
+    "word": "polished",
+    "phonetic": "/ˈpɒlɪʃt/",
+    "partOfSpeech": "verb",
+    "definition": "verb: To shine; to make a surface very smooth or shiny by rubbing, cleaning, or grinding.\nverb: To refine; remove imperfections from.\nadjective: Made smooth or shiny by polishing.\nadjective: Refined, elegant.",
+    "example": "He polished up the chrome until it gleamed.",
+    "usage": [
+      "The band has polished its performance since the last concert.",
+      "Steel polishes well.",
+      "polished shoes"
+    ],
+    "context": "",
+    "addedAt": 1796909798664
+  },
+  {
+    "word": "measles",
+    "phonetic": "/ˈmiːzəlz/",
+    "partOfSpeech": "noun",
+    "definition": "noun: Rubeola, an acute highly contagious disease, often of childhood, caused by Measles virus, of genus Morbillivirus, featuring a spreading red skin rash, fever, runny nose, cough and red eyes\nnoun: Any of several other similar diseases, such as German measles.",
+    "example": "",
+    "usage": [],
+    "context": "",
+    "addedAt": 1796909845564
+  },
+  {
+    "word": "chronic stress",
+    "phonetic": "",
+    "partOfSpeech": "",
+    "definition": "",
+    "example": "",
+    "usage": [],
+    "context": "",
+    "addedAt": 1796910060218
+  },
+  {
+    "word": "deporting",
+    "phonetic": "",
+    "partOfSpeech": "verb",
+    "definition": "verb: To comport (oneself); to behave.\nverb: To evict, especially from a country.",
+    "example": "",
+    "usage": [],
+    "context": "",
+    "addedAt": 1796910316215
+  },
+  {
+    "word": "invigorating",
+    "phonetic": "",
+    "partOfSpeech": "verb",
+    "definition": "verb: To impart vigor, strength, or vitality to.\nverb: To heighten or intensify.\nadjective: Giving strength, energy and vitality.",
+    "example": "Exercise is invigorating.",
+    "usage": [
+      "The cold water invigorated him."
+    ],
+    "context": "Finland's high unemployment shows its labour market has adapted poorly to external shocks and a changing economy, the Bank of Finland said in a new report on invigorating the economy.",
+    "addedAt": 1796912744075
+  },
+  {
+    "word": "attainment",
+    "phonetic": "/əˈteɪnmənt/",
+    "partOfSpeech": "noun",
+    "definition": "noun: The act of attaining; the act of arriving at or reaching; the act of obtaining by exertion or effort.\nnoun: That which is attained, or obtained by exertion; acquisition; acquirement.",
+    "example": "",
+    "usage": [],
+    "context": "Educational attainment among young adults has fallen behind the other Nordic countries, and learning outcomes have weakened.",
+    "addedAt": 1796912974694
+  },
+  {
+    "word": "butler",
+    "phonetic": "/ˈbʌt.lə(ɹ)/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A manservant having charge of wines and liquors.\nnoun: The chief male servant of a household who has charge of other employees, receives guests, directs the serving of meals, and performs various personal services.\nverb: To buttle, to dispense wines or liquors; to take the place of a butler.",
+    "example": "",
+    "usage": [],
+    "context": "The digital butler is raising privacy concerns.",
+    "addedAt": 1796913287023
+  },
+  {
+    "word": "fess",
+    "phonetic": "/fɛs/",
+    "partOfSpeech": "verb",
+    "definition": "verb: To confess; to admit.\nnoun: A horizontal band across the middle of the shield.\nadjective: (British dialect) Proud; conceited.\nadjective: (British dialect) Lively; active; strong.",
+    "example": "",
+    "usage": [],
+    "context": "",
+    "addedAt": 1796916641853
+  },
+  {
+    "word": "busted",
+    "phonetic": "/ˈbʌstəd/",
+    "partOfSpeech": "adjective",
+    "definition": "adjective: (often used in combination with an adjective) Having a certain type of bust (breasts; cleavage).\nverb: To break.\nverb: To arrest (someone) for a crime.",
+    "example": "I busted my cooker while trying to fix it.",
+    "usage": [
+      "He busted huge air off that jump!",
+      "He busted him down to patrolman for insubordination.",
+      "I'd like to help you, but I'm busted."
+    ],
+    "context": "",
+    "addedAt": 1796916661583
+  },
+  {
+    "word": "altitudes",
+    "phonetic": "",
+    "partOfSpeech": "noun",
+    "definition": "noun: The absolute height of a location, usually measured from sea level.\nnoun: A vertical distance.",
+    "example": "As the altitude increases, the temperature gets lower, so remember to bring warm clothes to the mountains.",
+    "usage": [
+      "The perpendicular height of a triangle is known as its altitude."
+    ],
+    "context": "altitudes",
+    "addedAt": 1796916770004
+  },
+  {
+    "word": "whilst",
+    "phonetic": "/hwaɪlst/",
+    "partOfSpeech": "conjunction",
+    "definition": "conjunction: (rare or literary in North America) While, at the same time.",
+    "example": "Drivers must switch off engines whilst on stand.",
+    "usage": [],
+    "context": "whilst",
+    "addedAt": 1796917130671
+  },
+  {
+    "word": "canal",
+    "phonetic": "/kəˈnɛl/",
+    "partOfSpeech": "noun",
+    "definition": "noun: An artificial waterway or artificially improved river used for travel, shipping, or irrigation.\nnoun: A tubular channel within the body.\nverb: To dig an artificial waterway in or to (a place), especially for drainage\nverb: To travel along a canal by boat",
+    "example": "",
+    "usage": [],
+    "context": "20Our forthcoming event is a trip along the canal from here to Dewhurst and back.",
+    "addedAt": 1796919425040
+  },
+  {
+    "word": "altered",
+    "phonetic": "/ˈɑl.tɚd/",
+    "partOfSpeech": "verb",
+    "definition": "verb: To change the form or structure of.\nverb: To become different.\nnoun: A kind of car in drag racing, usually with a partial body situated behind the exposed engine.\nadjective: Having been changed from an original form.\nadjective: (of an animal, usually a pet) Neutered; having had testicles or uterus and ovaries removed to prevent procreation.",
+    "example": "",
+    "usage": [],
+    "context": "altered",
+    "addedAt": 1796921024185
+  },
+  {
+    "word": "adverse",
+    "phonetic": "/ədˈvɜ(ɹ)s/",
+    "partOfSpeech": "adjective",
+    "definition": "adjective: Unfavorable; antagonistic in purpose or effect; hostile; actively opposing one's interests or wishes; contrary to one's welfare; acting against; working in an opposing direction.\nadjective: Opposed; contrary; opposing one's interests or desire.",
+    "example": "adverse criticism",
+    "usage": [
+      "adverse circumstances",
+      "the adverse page"
+    ],
+    "context": "adverse",
+    "addedAt": 1796921672506
+  },
+  {
     "word": "wheeling",
     "phonetic": "",
     "partOfSpeech": "verb",
@@ -1023,5 +1864,15 @@
     ],
     "context": "Why do I feel like I'm third-wheeling?",
     "addedAt": 1796928128644
+  },
+  {
+    "word": "ruse",
+    "phonetic": "/ɹuːz/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A turning or doubling back, especially of animals to get out of the way of hunting dogs.\nnoun: (by extension) An action intended to deceive; a trick.\nverb: To deceive or trick using a ruse.\nverb: Of an animal: to turn or double back to elude hunters or their hunting dogs.",
+    "example": "",
+    "usage": [],
+    "context": "",
+    "addedAt": 1796987353010
   }
 ]
