@@ -1973,5 +1973,15 @@
     ],
     "context": "",
     "addedAt": 1796991055771
+  },
+  {
+    "word": "plummet",
+    "phonetic": "/ˈplʌm.ət/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A piece of lead attached to a line, used in sounding the depth of water, a plumb bob or a plumb line\nnoun: Hence, any weight\nverb: To drop swiftly, in a direct manner; to fall quickly.",
+    "example": "After its ascent, the arrow plummeted to earth.",
+    "usage": [],
+    "context": "",
+    "addedAt": 1796993997651
   }
 ]
