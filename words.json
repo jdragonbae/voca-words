@@ -33,7 +33,7 @@
     "word": "outbreak",
     "phonetic": "/ˈaʊtbɹeɪk/",
     "partOfSpeech": "noun",
-    "definition": "noun: An eruption; the sudden appearance of a rash, disease, etc.\nverb: To burst out.noun: An outburst or sudden eruption, especially of violence and mischief.\n\nverb: To break forth.",
+    "definition": "noun: An eruption; the sudden appearance of a rash, disease, etc.\nnoun: An outburst or sudden eruption, especially of violence and mischief.\nverb: To burst out.\nverb: To break forth.",
     "example": "Any epidemic outbreak causes understandable panic.",
     "usage": [
       "There has been an outbreak of broken windows in the street.",
@@ -1022,28 +1022,6 @@
     "addedAt": 1796065682494
   },
   {
-    "word": "succumbed",
-    "phonetic": "",
-    "partOfSpeech": "verb",
-    "definition": "verb: To yield to an overpowering force or overwhelming desire.\nverb: To give up, or give in.",
-    "example": "Thai culture as in many other Asian cultures, is succumbing to the influence of westernization.",
-    "usage": [
-      "succumb to pneumonia"
-    ],
-    "context": "The key, Russell says, is to identify and study those trees that have survived and work out why they stood tall when millions of others succumbed.",
-    "addedAt": 1796136536384
-  },
-  {
-    "word": "hedgerows",
-    "phonetic": "",
-    "partOfSpeech": "noun",
-    "definition": "noun: A row of closely planted bushes or trees forming a hedge",
-    "example": "",
-    "usage": [],
-    "context": "Today, elms still exist in the southern English countryside but mostly only in low hedgerows between fields.",
-    "addedAt": 1796138444120
-  },
-  {
     "word": "redundancies",
     "phonetic": "",
     "partOfSpeech": "noun",
@@ -1094,6 +1072,16 @@
     "addedAt": 1796234847724
   },
   {
+    "word": "hedgerows",
+    "phonetic": "",
+    "partOfSpeech": "noun",
+    "definition": "noun: A row of closely planted bushes or trees forming a hedge",
+    "example": "",
+    "usage": [],
+    "context": "Today, elms still exist in the southern English countryside but mostly only in low hedgerows between fields.",
+    "addedAt": 1796236970635
+  },
+  {
     "word": "specimens",
     "phonetic": "/ˈspɛsɪmɪnz/",
     "partOfSpeech": "noun",
@@ -1102,6 +1090,18 @@
     "usage": [],
     "context": "Yet mature specimens have been identified, in counties such as Cambridgeshire, that are hundreds of years old, and have mysteriously escaped the epidemic.",
     "addedAt": 1796251571593
+  },
+  {
+    "word": "succumbed",
+    "phonetic": "",
+    "partOfSpeech": "verb",
+    "definition": "verb: To yield to an overpowering force or overwhelming desire.\nverb: To give up, or give in.",
+    "example": "Thai culture as in many other Asian cultures, is succumbing to the influence of westernization.",
+    "usage": [
+      "succumb to pneumonia"
+    ],
+    "context": "The key, Russell says, is to identify and study those trees that have survived and work out why they stood tall when millions of others succumbed.",
+    "addedAt": 1796251607428
   },
   {
     "word": "counties",
@@ -2023,5 +2023,17 @@
     "usage": [],
     "context": "23I thought that had been taken off the syllabus for this year.",
     "addedAt": 1797002967960
+  },
+  {
+    "word": "neglected",
+    "phonetic": "/nɪˈɡlɛktɪd/",
+    "partOfSpeech": "verb",
+    "definition": "verb: To fail to care for or attend to something.\nverb: To omit to notice; to forbear to treat with attention or respect; to slight.\nadjective: Suffering from neglect.",
+    "example": "to neglect duty or business;  to neglect to pay debts",
+    "usage": [
+      "to neglect strangers"
+    ],
+    "context": "Neglected",
+    "addedAt": 1797013061114
   }
 ]
