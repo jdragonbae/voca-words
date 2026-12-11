@@ -1925,5 +1925,15 @@
     ],
     "context": "Finnish government MPs draw up \"Christmas gift money\" wish list",
     "addedAt": 1796988730770
+  },
+  {
+    "word": "discretionary",
+    "phonetic": "/dɪˈskɹɛʃən(ə)ɹi/",
+    "partOfSpeech": "adjective",
+    "definition": "adjective: Available at one's discretion; able to be used as one chooses; left to or regulated by one's own discretion or judgment.",
+    "example": "discretionary income",
+    "usage": [],
+    "context": "Parliament's finance committee has finalised this year's proposed allocation of so-called \"Christmas gift money\", a procedure which allows coalition party MPs to add discretionary suggestions to next year's state budget.",
+    "addedAt": 1796988846350
   }
 ]
