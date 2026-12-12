@@ -2055,5 +2055,17 @@
     "usage": [],
     "context": "",
     "addedAt": 1797076978765
+  },
+  {
+    "word": "stained",
+    "phonetic": "/steɪnd/",
+    "partOfSpeech": "verb",
+    "definition": "verb: To discolour.\nverb: To taint or tarnish someone's character or reputation\nadjective: Having a stain\nadjective: Coloured by adding a pigment",
+    "example": "armour stained with blood",
+    "usage": [
+      "the stained glass used for church windows"
+    ],
+    "context": "",
+    "addedAt": 1797077144619
   }
 ]
