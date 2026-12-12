@@ -2067,5 +2067,15 @@
     ],
     "context": "",
     "addedAt": 1797077144619
+  },
+  {
+    "word": "cheque",
+    "phonetic": "/tʃɛk/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A draft directing a bank to pay money to a named person or entity.",
+    "example": "I was not carrying cash, so I wrote a cheque for the amount.",
+    "usage": [],
+    "context": "",
+    "addedAt": 1797077777657
   }
 ]
