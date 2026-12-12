@@ -2035,5 +2035,15 @@
     ],
     "context": "Neglected",
     "addedAt": 1797013061114
+  },
+  {
+    "word": "ceded",
+    "phonetic": "/ˈsiːdɪd/",
+    "partOfSpeech": "verb",
+    "definition": "verb: To give up; yield to another.\nverb: To give way.",
+    "example": "Edward decided to cede the province.",
+    "usage": [],
+    "context": "Ceded",
+    "addedAt": 1797073296079
   }
 ]
