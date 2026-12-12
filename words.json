@@ -2099,5 +2099,19 @@
     "usage": [],
     "context": "",
     "addedAt": 1797079336009
+  },
+  {
+    "word": "swept",
+    "phonetic": "/ˈswɛpt/",
+    "partOfSpeech": "verb",
+    "definition": "verb: To clean (a surface) by means of a stroking motion of a broom or brush.\nverb: To move through a (horizontal) arc or similar long stroke.",
+    "example": "to sweep a floor, the street, or a chimney",
+    "usage": [
+      "The offended countess swept out of the ballroom.",
+      "She swept the peelings off the table onto the floor.",
+      "Their long descending train, / With rubies edg'd and sapphires, swept the plain."
+    ],
+    "context": "",
+    "addedAt": 1797079591757
   }
 ]
