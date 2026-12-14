@@ -2211,5 +2211,19 @@
     ],
     "context": "",
     "addedAt": 1797249821805
+  },
+  {
+    "word": "fumes",
+    "phonetic": "/fjuːmz/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A gas or vapour/vapor that is strong-smelling or dangerous to inhale.\nnoun: A material that has been vaporized from the solid or liquid state to the gas state and re-coalesced to the solid state.\nverb: To expose (something) to fumes; specifically, to expose wood, etc., to ammonia in order to produce dark tints.\nverb: To apply or offer incense to.",
+    "example": "Don't stand around in there breathing the fumes while the adhesive cures.",
+    "usage": [
+      "Lead fume is a greyish powder, mainly comprising lead sulfate.",
+      "the fumes of passion",
+      "He’s still fuming about the argument they had yesterday."
+    ],
+    "context": "",
+    "addedAt": 1797250932587
   }
 ]
