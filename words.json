@@ -33,7 +33,7 @@
     "word": "outbreak",
     "phonetic": "/ˈaʊtbɹeɪk/",
     "partOfSpeech": "noun",
-    "definition": "noun: An eruption; the sudden appearance of a rash, disease, etc.\nverb: To burst out.noun: An outburst or sudden eruption, especially of violence and mischief.\n\nverb: To break forth.",
+    "definition": "noun: An eruption; the sudden appearance of a rash, disease, etc.\nnoun: An outburst or sudden eruption, especially of violence and mischief.\nverb: To burst out.\nverb: To break forth.",
     "example": "Any epidemic outbreak causes understandable panic.",
     "usage": [
       "There has been an outbreak of broken windows in the street.",
@@ -2156,5 +2156,38 @@
     "usage": [],
     "context": "",
     "addedAt": 1797247644828
+  },
+  {
+    "word": "clear-out",
+    "phonetic": "",
+    "partOfSpeech": "noun",
+    "definition": "noun: The act of emptying a room or space.\nnoun: A semicircular sweep with the ball grasped firmly in both hands.",
+    "example": "We should give the garage a clear-out to make space for the new car.",
+    "usage": [],
+    "context": "",
+    "addedAt": 1797247693364
+  },
+  {
+    "word": "tidy",
+    "phonetic": "/ˈtaɪdi/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A tabletop container for pens and stationery.\nnoun: A cover, often of tatting, drawn work, or other ornamental work, for the back of a chair, the arms of a sofa, etc.\nverb: To make tidy; to neaten.\nadjective: Arranged neatly and in order.\nadjective: Not messy; neat and controlled.",
+    "example": "a desk tidy",
+    "usage": [
+      "Keep Britain tidy.",
+      "The scheme made a tidy profit."
+    ],
+    "context": "",
+    "addedAt": 1797247732621
+  },
+  {
+    "word": "cupboard",
+    "phonetic": "/ˈkʌbəd/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A board or table used to openly hold and display silver plate and other dishware; a sideboard; a buffet.\nnoun: Things displayed on a sideboard; dishware, particularly valuable plate.\nverb: To collect, as into a cupboard; to hoard.",
+    "example": "Put the cups back into the cupboard.",
+    "usage": [],
+    "context": "",
+    "addedAt": 1797247793170
   }
 ]
