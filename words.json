@@ -2338,5 +2338,25 @@
     ],
     "context": "1 in 5 Finnish firms encounter attempts to evade Russia sanctions, survey finds",
     "addedAt": 1797263206597
+  },
+  {
+    "word": "tariffs",
+    "phonetic": "",
+    "partOfSpeech": "noun",
+    "definition": "noun: A system of government-imposed duties levied on imported or exported goods; a list of such duties, or the duties themselves.\nnoun: A schedule of rates, fees or prices.",
+    "example": "",
+    "usage": [],
+    "context": "US President Donald Trump's import tariffs are meanwhile hampering exports to the United States, and the war in the Persian Gulf has made life harder for businesses and pushed up transport costs.",
+    "addedAt": 1797263424543
+  },
+  {
+    "word": "hampering",
+    "phonetic": "",
+    "partOfSpeech": "verb",
+    "definition": "verb: To put into a hamper.\nnoun: That which hampers; an impediment.",
+    "example": "Competition pigeons are hampered for the truck trip to the point of release where the race back starts.",
+    "usage": [],
+    "context": "US President Donald Trump's import tariffs are meanwhile hampering exports to the United States, and the war in the Persian Gulf has made life harder for businesses and pushed up transport costs.",
+    "addedAt": 1797263431148
   }
 ]
