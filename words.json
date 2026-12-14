@@ -2281,5 +2281,30 @@
     "usage": [],
     "context": "",
     "addedAt": 1797262124684
+  },
+  {
+    "word": "thaw",
+    "phonetic": "/θɔː/",
+    "partOfSpeech": "noun",
+    "definition": "noun: The melting of ice, snow, or other congealed matter; the resolution of ice, or the like, into the state of a fluid; liquefaction by heat of anything congealed by frost\nnoun: A warmth of weather sufficient to melt that which is frozen\nverb: To gradually melt, dissolve, or become fluid; to soften from frozen\nverb: To become so warm as to melt ice and snow — said in reference to the weather, and used impersonally.",
+    "example": "the ice thaws",
+    "usage": [
+      "It's beginning to thaw.",
+      "Her anger has thawed."
+    ],
+    "context": "Finland shivers ahead of thaw",
+    "addedAt": 1797262781258
+  },
+  {
+    "word": "shivers",
+    "phonetic": "",
+    "partOfSpeech": "noun",
+    "definition": "noun: The act of shivering.\nnoun: A bodily response to early hypothermia.Wp\nverb: To tremble or shake, especially when cold or frightened.\nverb: To cause to shake or tremble, as a sail, by steering close to the wind.",
+    "example": "A shiver went up my spine.",
+    "usage": [
+      "They stood outside for hours, shivering in the frosty air."
+    ],
+    "context": "Finland shivers ahead of thaw",
+    "addedAt": 1797262824831
   }
 ]
