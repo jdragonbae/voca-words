@@ -2326,5 +2326,17 @@
     "usage": [],
     "context": "Preliminary figures show inflation in the euro area eased to 3.",
     "addedAt": 1797263115721
+  },
+  {
+    "word": "sanctions",
+    "phonetic": "",
+    "partOfSpeech": "noun",
+    "definition": "noun: An approval, by an authority, generally one that makes something valid.\nnoun: A penalty, punishment, or some coercive measure, intended to ensure compliance; especially one adopted by several nations, or by an international body.\nverb: To ratify; to make valid.\nverb: To give official authorization or approval to; to countenance.",
+    "example": "The whalers had been operating in the contested waters off the island with sanction from the Japanese government.",
+    "usage": [
+      "The United States enacted a new round of sanctions against the apartheid regime of South Africa."
+    ],
+    "context": "1 in 5 Finnish firms encounter attempts to evade Russia sanctions, survey finds",
+    "addedAt": 1797263206597
   }
 ]
