@@ -2235,5 +2235,17 @@
     "usage": [],
     "context": "Think of them as your colleague or friend, most are really amicable and remember it's a language test not knowledge test, there is no right or wrong answer, they just want to see if you are capable of holding a conversation at length",
     "addedAt": 1797253670800
+  },
+  {
+    "word": "extraordinary",
+    "phonetic": "/ɪksˈtɹɔː(ɹ)dɪnəɹi/",
+    "partOfSpeech": "noun",
+    "definition": "noun: Anything that goes beyond what is ordinary.\nadjective: Not ordinary; exceptional; unusual.\nadjective: Remarkably good.",
+    "example": "an extraordinary poet",
+    "usage": [
+      "an extraordinary professor in a German university"
+    ],
+    "context": "",
+    "addedAt": 1797254085335
   }
 ]
