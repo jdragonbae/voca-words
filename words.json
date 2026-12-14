@@ -2396,5 +2396,30 @@
     ],
     "context": "Catching a glimpse of the spectacle depends heavily on cloud conditions, but the best chances are expected in Finnish Lapland.",
     "addedAt": 1797263881603
+  },
+  {
+    "word": "contagious",
+    "phonetic": "/kənˈteɪdʒəs/",
+    "partOfSpeech": "adjective",
+    "definition": "adjective: (of a disease) Easily transmitted to others.\nadjective: Easily passed on to others.",
+    "example": "The flu was so contagious that everybody in town got sick!",
+    "usage": [
+      "Wearing jeans was a contagious fad at that time.",
+      "They were highly contagious, spreading bacteria to other people."
+    ],
+    "context": "The good news, however, is that positive emotions, such as hope, are contagious too, and are powerful in inducing people to act to find solutions.",
+    "addedAt": 1797268444543
+  },
+  {
+    "word": "conscientious",
+    "phonetic": "/ˌkɒnʃiˈɛnʃəs/",
+    "partOfSpeech": "adjective",
+    "definition": "adjective: Thorough, careful, or vigilant in one’s task performance.\nadjective: Influenced by conscience; governed by a strict regard to the dictates of conscience, or by the known or supposed rules of right and wrong (said of a person).",
+    "example": "He was a thoughtful and conscientious worker.",
+    "usage": [
+      "The advice of wise and conscientious women."
+    ],
+    "context": "Being aware of the close relationship between people’s emotional state and how they process information can help us frame our messages more effectively and become conscientious agents of change.",
+    "addedAt": 1797268481183
   }
 ]
