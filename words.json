@@ -2146,5 +2146,15 @@
     ],
     "context": "",
     "addedAt": 1797243629490
+  },
+  {
+    "word": "hoard",
+    "phonetic": "/hɔːd/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A hidden supply or fund.\nnoun: A cache of valuable objects or artefacts; a trove.\nverb: To amass, usually for one's own private collection.",
+    "example": "a hoard of provisions; a hoard of money",
+    "usage": [],
+    "context": "",
+    "addedAt": 1797247644828
   }
 ]
