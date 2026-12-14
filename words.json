@@ -2358,5 +2358,43 @@
     "usage": [],
     "context": "US President Donald Trump's import tariffs are meanwhile hampering exports to the United States, and the war in the Persian Gulf has made life harder for businesses and pushed up transport costs.",
     "addedAt": 1797263431148
+  },
+  {
+    "word": "comprising",
+    "phonetic": "/kəmˈpɹaɪzɪŋ/",
+    "partOfSpeech": "verb",
+    "definition": "verb: To be made up of; to consist of (especially a comprehensive list of parts).\nverb: To contain or embrace.",
+    "example": "The parts are comprised by the whole.",
+    "usage": [
+      "Our committee comprises a president, secretary, treasurer and five other members.",
+      "A team is comprised of its members."
+    ],
+    "context": "\"These new orders are a strong recognition of the expertise and commitment of our shipbuilding community, comprising up to 7,000 people working onsite at the Meyer Turku shipyard,\" Meyer Turku CEO Casimir Lindholm said.",
+    "addedAt": 1797263769956
+  },
+  {
+    "word": "reinforce",
+    "phonetic": "/ˌɹiːɪnˈfɔː(ɹ)s/",
+    "partOfSpeech": "verb",
+    "definition": "verb: To strengthen, especially by addition or augmentation.\nverb: To emphasize or review.",
+    "example": "He reinforced the handle with a metal rod and a bit of tape.",
+    "usage": [
+      "The right homework will reinforce and complement the lesson!",
+      "Advertising for fast food can reinforce unhealthy dietary tendencies."
+    ],
+    "context": "\"These investments strengthen Finland’s industrial base, create opportunities for businesses throughout the maritime supply chain, and reinforce our position as a global leader in advanced shipbuilding and maritime innovation,\" Finland's Minister of Economic Affairs Sakari Puisto (Finns) said.",
+    "addedAt": 1797263831316
+  },
+  {
+    "word": "glimpse",
+    "phonetic": "/ɡlɪmps/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A brief look, glance, or peek.\nnoun: A sudden flash.\nverb: To see or view briefly or incompletely.\nverb: To appear by glimpses.",
+    "example": "I only got a glimpse of the car, so I can tell you the colour but not the registration number.",
+    "usage": [
+      "I have only begun to glimpse the magnitude of the problem."
+    ],
+    "context": "Catching a glimpse of the spectacle depends heavily on cloud conditions, but the best chances are expected in Finnish Lapland.",
+    "addedAt": 1797263881603
   }
 ]
