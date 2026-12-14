@@ -33,7 +33,7 @@
     "word": "outbreak",
     "phonetic": "/ˈaʊtbɹeɪk/",
     "partOfSpeech": "noun",
-    "definition": "noun: An eruption; the sudden appearance of a rash, disease, etc.\nverb: To burst out.noun: An outburst or sudden eruption, especially of violence and mischief.\n\nverb: To break forth.",
+    "definition": "noun: An eruption; the sudden appearance of a rash, disease, etc.\nnoun: An outburst or sudden eruption, especially of violence and mischief.\nverb: To burst out.\nverb: To break forth.",
     "example": "Any epidemic outbreak causes understandable panic.",
     "usage": [
       "There has been an outbreak of broken windows in the street.",
@@ -2247,5 +2247,15 @@
     ],
     "context": "",
     "addedAt": 1797254085335
+  },
+  {
+    "word": "rejoiced",
+    "phonetic": "/ɹɪˈd͡ʒɔɪst/",
+    "partOfSpeech": "verb",
+    "definition": "verb: To be very happy, be delighted, exult; to feel joy.\nverb: To have (someone) as a lover or spouse; to enjoy sexually.\nadjective: Joyful, delighted.",
+    "example": "",
+    "usage": [],
+    "context": "And the world rejoiced",
+    "addedAt": 1797254220268
   }
 ]
