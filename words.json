@@ -2316,5 +2316,15 @@
     "usage": [],
     "context": "Further south, the mercury will sit at around -4C to -10C, and people have been advised to wrap up warm.",
     "addedAt": 1797262908574
+  },
+  {
+    "word": "preliminary",
+    "phonetic": "/pɹɪˈlɪmɪnəɹi/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A preparation for a main matter; an introduction.\nnoun: Any of a series of sports events that determine the finalists\nadjective: In preparation for the main matter; initial, introductory, preparatory.",
+    "example": "These are just the preliminary results.",
+    "usage": [],
+    "context": "Preliminary figures show inflation in the euro area eased to 3.",
+    "addedAt": 1797263115721
   }
 ]
