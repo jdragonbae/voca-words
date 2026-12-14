@@ -2123,5 +2123,28 @@
     "usage": [],
     "context": "",
     "addedAt": 1797243227406
+  },
+  {
+    "word": "promenade",
+    "phonetic": "/pɹɒməˈneɪd/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A prom (dance).\nnoun: A walk taken for pleasure, display, or exercise; a stroll.\nverb: To walk for amusement, show, or exercise.\nverb: To perform the stylized walk of a square dance.",
+    "example": "",
+    "usage": [],
+    "context": "",
+    "addedAt": 1797243573759
+  },
+  {
+    "word": "huts",
+    "phonetic": "/hʌts/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A small, simple one-storey dwelling or shelter, often with just one room, and generally built of readily available local materials.\nnoun: A small wooden shed.\nverb: To provide (someone) with shelter in a hut.\nverb: To take shelter in a hut.",
+    "example": "a thatched hut; a mud hut; a shepherd’s hut",
+    "usage": [
+      "a groundsman’s hut",
+      "to hut troops in winter quarters"
+    ],
+    "context": "",
+    "addedAt": 1797243629490
   }
 ]
