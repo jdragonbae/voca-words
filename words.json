@@ -33,7 +33,7 @@
     "word": "outbreak",
     "phonetic": "/ˈaʊtbɹeɪk/",
     "partOfSpeech": "noun",
-    "definition": "noun: An eruption; the sudden appearance of a rash, disease, etc.\nnoun: An outburst or sudden eruption, especially of violence and mischief.\nverb: To burst out.\nverb: To break forth.",
+    "definition": "noun: An eruption; the sudden appearance of a rash, disease, etc.\nverb: To burst out.noun: An outburst or sudden eruption, especially of violence and mischief.\n\nverb: To break forth.",
     "example": "Any epidemic outbreak causes understandable panic.",
     "usage": [
       "There has been an outbreak of broken windows in the street.",
@@ -2257,5 +2257,19 @@
     "usage": [],
     "context": "And the world rejoiced",
     "addedAt": 1797254220268
+  },
+  {
+    "word": "shook",
+    "phonetic": "/ʃʊk/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A set of pieces for making a cask or box, usually wood.\nnoun: The parts of a piece of house furniture, as a bedstead, packed together.\nverb: To pack (staves, etc.) in a shook.\nadjective: Shaken up; rattled; shocked or surprised.",
+    "example": "He shook the can of soda for thirty seconds before delivering it to me, so that, when I popped it open, soda went everywhere.",
+    "usage": [
+      "Shaking his head, he kept repeating \"No, no, no\".",
+      "to shake fruit down from a tree",
+      "He was shaken by what had happened."
+    ],
+    "context": "",
+    "addedAt": 1797261738820
   }
 ]
