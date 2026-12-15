@@ -2619,5 +2619,19 @@
     "usage": [],
     "context": "",
     "addedAt": 1797347293522
+  },
+  {
+    "word": "wounded",
+    "phonetic": "/ˈwuːndɪd/",
+    "partOfSpeech": "verb",
+    "definition": "verb: To hurt or injure (someone) by cutting, piercing, or tearing the skin.\nverb: To hurt (a person's feelings).\nadjective: Suffering from a wound, especially one acquired in battle from a weapon, such as a gun or a knife.\nadjective: Suffering from an emotional injury.",
+    "example": "The police officer wounded the suspect during the fight that ensued.",
+    "usage": [
+      "The actor's pride was wounded when the leading role went to his rival.",
+      "A wounded soldier.",
+      "My wounded pride never recovered from her rejection."
+    ],
+    "context": "In an interview with US news channel CNN, Stubb said that Ukraine killed or wounded 55,000 Russian soldiers in October and 68,000 in November.",
+    "addedAt": 1797348876667
   }
 ]
