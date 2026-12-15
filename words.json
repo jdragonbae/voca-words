@@ -2677,5 +2677,15 @@
     ],
     "context": "",
     "addedAt": 1797351662348
+  },
+  {
+    "word": "vessels",
+    "phonetic": "/ˈvɛsəlz/",
+    "partOfSpeech": "noun",
+    "definition": "noun: Any craft designed for transportation on water, such as a ship or boat.\nnoun: A craft designed for transportation through air or space.\nverb: To put into a vessel.",
+    "example": "Blood and lymph vessels are found in humans; xylem and phloem vessels are found in plants.",
+    "usage": [],
+    "context": "",
+    "addedAt": 1797352251154
   }
 ]
