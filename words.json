@@ -2687,5 +2687,15 @@
     "usage": [],
     "context": "",
     "addedAt": 1797352251154
+  },
+  {
+    "word": "compromised",
+    "phonetic": "",
+    "partOfSpeech": "verb",
+    "definition": "verb: To bind by mutual agreement.\nverb: To adjust and settle by mutual concessions; to compound.\nadjective: Having been compromised.",
+    "example": "He tried to compromise the security in the computer by guessing the password.",
+    "usage": [],
+    "context": "",
+    "addedAt": 1797352883471
   }
 ]
