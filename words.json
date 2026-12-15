@@ -2579,5 +2579,25 @@
     "usage": [],
     "context": "",
     "addedAt": 1797342151141
+  },
+  {
+    "word": "turmoil",
+    "phonetic": "/ˈtɜːmɔɪl/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A state of great disorder or uncertainty.\nnoun: Harassing labour; trouble; disturbance.\nverb: To be disquieted or confused; to be in commotion.\nverb: To harass with commotion; to disquiet; to worry.",
+    "example": "",
+    "usage": [],
+    "context": "",
+    "addedAt": 1797346623447
+  },
+  {
+    "word": "astounding",
+    "phonetic": "",
+    "partOfSpeech": "verb",
+    "definition": "verb: To astonish, bewilder or dazzle.\nadjective: That astounds or astound.",
+    "example": "astounding success; an astounding spectacle",
+    "usage": [],
+    "context": "",
+    "addedAt": 1797346676964
   }
 ]
