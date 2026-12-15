@@ -33,7 +33,7 @@
     "word": "outbreak",
     "phonetic": "/ˈaʊtbɹeɪk/",
     "partOfSpeech": "noun",
-    "definition": "noun: An eruption; the sudden appearance of a rash, disease, etc.\nnoun: An outburst or sudden eruption, especially of violence and mischief.\nverb: To burst out.\nverb: To break forth.",
+    "definition": "noun: An eruption; the sudden appearance of a rash, disease, etc.\nverb: To burst out.noun: An outburst or sudden eruption, especially of violence and mischief.\n\nverb: To break forth.",
     "example": "Any epidemic outbreak causes understandable panic.",
     "usage": [
       "There has been an outbreak of broken windows in the street.",
@@ -2559,5 +2559,15 @@
     "usage": [],
     "context": "",
     "addedAt": 1797340590060
+  },
+  {
+    "word": "coercive",
+    "phonetic": "",
+    "partOfSpeech": "adjective",
+    "definition": "adjective: Displaying a tendency or intent to coerce\nadjective: (of a function F) such that the ration of |F(x)| to x approaches infinity as x approaches infinity",
+    "example": "",
+    "usage": [],
+    "context": "",
+    "addedAt": 1797341686649
   }
 ]
