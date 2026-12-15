@@ -33,7 +33,7 @@
     "word": "outbreak",
     "phonetic": "/ˈaʊtbɹeɪk/",
     "partOfSpeech": "noun",
-    "definition": "noun: An eruption; the sudden appearance of a rash, disease, etc.\nverb: To burst out.noun: An outburst or sudden eruption, especially of violence and mischief.\n\nverb: To break forth.",
+    "definition": "noun: An eruption; the sudden appearance of a rash, disease, etc.\nnoun: An outburst or sudden eruption, especially of violence and mischief.\nverb: To burst out.\nverb: To break forth.",
     "example": "Any epidemic outbreak causes understandable panic.",
     "usage": [
       "There has been an outbreak of broken windows in the street.",
@@ -2515,5 +2515,27 @@
     "usage": [],
     "context": "",
     "addedAt": 1797338623897
+  },
+  {
+    "word": "tarnished",
+    "phonetic": "/ˈtɑɹnɪʃt/",
+    "partOfSpeech": "verb",
+    "definition": "verb: To oxidize or discolor due to oxidation.\nverb: To soil, sully, damage or compromise\nadjective: Discolored or blemished.\nadjective: (by extension, of one's reputation, name or word) Sullied or dishonored.",
+    "example": "Careful storage of silver will prevent it from tarnishing.",
+    "usage": [
+      "He is afraid that he will tarnish his reputation if he disagrees."
+    ],
+    "context": "tarnished",
+    "addedAt": 1797340299794
+  },
+  {
+    "word": "squeaky",
+    "phonetic": "/ˈskwiːki/",
+    "partOfSpeech": "adjective",
+    "definition": "adjective: Tending to produce a high-pitched sound or squeak.",
+    "example": "",
+    "usage": [],
+    "context": "",
+    "addedAt": 1797340309459
   }
 ]
