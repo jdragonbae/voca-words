@@ -2707,5 +2707,17 @@
     "usage": [],
     "context": "",
     "addedAt": 1797353089040
+  },
+  {
+    "word": "fairy tale",
+    "phonetic": "",
+    "partOfSpeech": "noun",
+    "definition": "noun: A folktale featuring fairies or similar fantasy characters.\nnoun: A story presented as true that is not believable.",
+    "example": "I used to love reading fairy tales when I was a child.",
+    "usage": [
+      "He's telling us another fairy tale about how great the software will be."
+    ],
+    "context": "",
+    "addedAt": 1797353475438
   }
 ]
