@@ -2719,5 +2719,27 @@
     ],
     "context": "",
     "addedAt": 1797353475438
+  },
+  {
+    "word": "oversight",
+    "phonetic": "/ˈoʊvə(ɹ)ˌsaɪt/",
+    "partOfSpeech": "noun",
+    "definition": "noun: An omission; something that is left out, missed or forgotten.\nnoun: Supervision or management.\nverb: To oversee; to supervise.\nverb: (Wiktionary and WMF jargon) To suppress content in a way that removes or minimizes its visibility or viewability.",
+    "example": "A small oversight at this stage can lead to big problems later.",
+    "usage": [
+      "The bureaucracy was subject to government oversight."
+    ],
+    "context": "While agreeing to the changes, the SDP demanded that the role of the courts and Parliament's Intelligence Oversight Committee be strengthened in the authorisation and oversight of intelligence operations.",
+    "addedAt": 1797354537141
+  },
+  {
+    "word": "surveillance",
+    "phonetic": "/səɹˈveɪ.ləns/",
+    "partOfSpeech": "noun",
+    "definition": "noun: Close observation of an individual or group; person or persons under suspicion.\nnoun: Continuous monitoring of disease occurrence for example.",
+    "example": "",
+    "usage": [],
+    "context": "The party also demanded safeguards against mass surveillance of ordinary citizens and guarantees for the protection of journalists' sources.",
+    "addedAt": 1797354552174
   }
 ]
