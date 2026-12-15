@@ -2537,5 +2537,17 @@
     "usage": [],
     "context": "",
     "addedAt": 1797340309459
+  },
+  {
+    "word": "hygiene",
+    "phonetic": "/ˈhaɪˌdʒiːn/",
+    "partOfSpeech": "noun",
+    "definition": "noun: The science of health, its promotion and preservation.\nnoun: Those conditions and practices that promote and preserve health.",
+    "example": "Hygiene is an important consideration in places where food is prepared.",
+    "usage": [
+      "They have poor personal hygiene."
+    ],
+    "context": "",
+    "addedAt": 1797340486776
   }
 ]
