@@ -2441,5 +2441,19 @@
     "usage": [],
     "context": "",
     "addedAt": 1797326113682
+  },
+  {
+    "word": "acute",
+    "phonetic": "/əˈkjuːt/",
+    "partOfSpeech": "noun",
+    "definition": "noun: A person who has the acute form of a disorder, such as schizophrenia.\nnoun: An accent or tone higher than others.\nverb: To give an acute sound to.\nverb: To make acute; to sharpen, to whet.\nadjective: Brief, quick, short.\nadjective: High or shrill.",
+    "example": "The word ‘cafe’ often has an acute over the ‘e’.",
+    "usage": [
+      "He acutes his rising inflection too much.",
+      "It was an acute event.",
+      "an acute accent or tone"
+    ],
+    "context": "",
+    "addedAt": 1797326329988
   }
 ]
