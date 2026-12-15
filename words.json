@@ -2663,5 +2663,19 @@
     "usage": [],
     "context": "",
     "addedAt": 1797351473424
+  },
+  {
+    "word": "plot",
+    "phonetic": "/plɒt/",
+    "partOfSpeech": "noun",
+    "definition": "noun: (authorship) The course of a story, comprising a series of incidents which are gradually unfolded, sometimes by unexpected means.\nnoun: An area or land used for building on or planting on.\nverb: To conceive (a crime, etc).\nverb: To trace out (a graph or diagram).",
+    "example": "The assassination of Lincoln was part of a larger plot.",
+    "usage": [
+      "They had plotted a robbery.",
+      "They plotted the number of edits per day.",
+      "Every five minutes they plotted their position."
+    ],
+    "context": "",
+    "addedAt": 1797351662348
   }
 ]
